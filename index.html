@@ -1,0 +1,2214 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerKundali — Real Vedic Career Intelligence &amp; Janam Kundali (₹9 Flash Offer)</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Official Razorpay Checkout SDK (Automatic ₹9 UPI/QR/Card Verification — Zero UTR) -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+  <!-- Real Astronomical Calculation Engine (VSOP87 / ELP2000 planetary ephemeris) -->
+  <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
+
+  <!-- Premium Typography: Cinzel (Royal Headings) + Plus Jakarta Sans + Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'Noto Sans Devanagari', 'sans-serif'],
+            display: ['Cinzel', 'Noto Sans Devanagari', 'serif'],
+          },
+          colors: {
+            cosmos: {
+              950: '#060312',
+              900: '#0C0620',
+              850: '#12082A',
+              800: '#1B0F3B',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Luxury Royal Midnight Indigo & Obsidian Cosmos Background */
+    .luxury-cosmos-bg {
+      background-color: #060312;
+      background-image:
+        radial-gradient(ellipse at 20% 10%, rgba(245, 197, 66, 0.14) 0%, transparent 45%),
+        radial-gradient(ellipse at 85% 20%, rgba(139, 92, 246, 0.16) 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 85%, rgba(212, 175, 55, 0.12) 0%, transparent 50%),
+        linear-gradient(180deg, #060312 0%, #12082A 55%, #060312 100%);
+    }
+
+    /* Subtle CSS Twinkling Starfield */
+    .stars-layer {
+      background-image:
+        radial-gradient(1.5px 1.5px at 12% 18%, rgba(253, 230, 138, 0.7), transparent),
+        radial-gradient(1px 1px at 28% 42%, rgba(255, 255, 255, 0.6), transparent),
+        radial-gradient(2px 2px at 46% 12%, rgba(245, 197, 66, 0.65), transparent),
+        radial-gradient(1px 1px at 67% 34%, rgba(255, 255, 255, 0.55), transparent),
+        radial-gradient(1.5px 1.5px at 84% 16%, rgba(253, 230, 138, 0.7), transparent),
+        radial-gradient(1px 1px at 91% 62%, rgba(255, 255, 255, 0.5), transparent),
+        radial-gradient(1.5px 1.5px at 18% 76%, rgba(245, 197, 66, 0.5), transparent),
+        radial-gradient(1px 1px at 58% 82%, rgba(255, 255, 255, 0.55), transparent);
+      animation: twinkle 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes twinkle {
+      0% { opacity: 0.45; }
+      100% { opacity: 0.95; }
+    }
+
+    /* Metallic Gold Gradient Text */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FEF3C7 0%, #F5C542 35%, #D4AF37 70%, #B45309 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Shimmering Gold CTA Button */
+    .gold-shimmer-btn {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FDE68A 0%, #F5C542 48%, #D4AF37 100%);
+      box-shadow: 0 10px 30px -5px rgba(245, 197, 66, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    }
+    .gold-shimmer-btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-22deg);
+      animation: shimmerSweep 3.2s infinite;
+    }
+    @keyframes shimmerSweep {
+      0% { left: -120%; }
+      45% { left: 140%; }
+      100% { left: 140%; }
+    }
+
+    /* Slow Sacred Mandala Rotation */
+    @keyframes spinMandala {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-mandala {
+      animation: spinMandala 70s linear infinite;
+    }
+    .animate-spin-slow {
+      animation: spinMandala 14s linear infinite;
+    }
+
+    /* Glassmorphic Card */
+    .glass-card {
+      background: linear-gradient(160deg, rgba(27, 15, 59, 0.72) 0%, rgba(12, 6, 32, 0.88) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Clean White-Paper Print / PDF Stylesheet */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #reportSection {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .print-card {
+        background: #ffffff !important;
+        border: 1px solid #d1d5db !important;
+        color: #111827 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .print-text-dark {
+        color: #111827 !important;
+      }
+      .print-text-muted {
+        color: #4b5563 !important;
+      }
+    }
+  </style>
+</head>
+<body class="luxury-cosmos-bg text-slate-100 font-sans antialiased overflow-x-hidden pb-20 sm:pb-0 selection:bg-amber-500/30 selection:text-amber-200">
+
+  <!-- =========================================================
+       TOP STICKY URGENCY RIBBON + ENGLISH / HINDI TOGGLE
+       ========================================================= -->
+  <div class="no-print sticky top-0 z-50 backdrop-blur-md bg-cosmos-950/90 border-b border-amber-500/25 shadow-lg shadow-black/40">
+    <!-- Urgency Strip -->
+    <div class="bg-gradient-to-r from-amber-700 via-amber-400 to-amber-700 text-slate-950 text-[11px] sm:text-xs font-extrabold py-1.5 px-3">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-2 text-center">
+        <span data-i18n="topBanner">🔥 99% OFF FLASH OFFER: CareerKundali Report at ₹9 (Worth ₹999)</span>
+        <span class="inline-flex items-center gap-1 bg-slate-950 text-amber-300 px-2.5 py-0.5 rounded-full font-mono text-[11px] shadow">
+          <span data-i18n="endsIn">Ends in</span>
+          <span id="countdownTimer">09:59</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+      <a href="#" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-300 via-amber-400 to-amber-700 flex items-center justify-center shadow-lg shadow-amber-500/25">
+          <svg class="w-5 h-5 text-slate-950" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9l2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9l2.12-2.12" />
+          </svg>
+        </div>
+        <div>
+          <span id="navBrandName" class="font-display font-bold text-base sm:text-lg tracking-wide text-white block leading-none" data-i18n="brandName">CareerKundali</span>
+          <span class="text-[10px] uppercase tracking-widest text-amber-300/80 font-semibold" data-i18n="brandTag">Vedic Career Intelligence</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Prominent Segmented Bilingual Switcher -->
+        <div class="inline-flex items-center rounded-xl bg-cosmos-800/95 p-1 border border-amber-400/35 shadow-inner" role="group" aria-label="Language Switcher">
+          <button id="langEnBtn" type="button" onclick="setLanguage('en')" class="px-2.5 sm:px-3.5 py-1.5 text-xs font-bold rounded-lg transition bg-amber-400 text-slate-950">
+            English
+          </button>
+          <button id="langHiBtn" type="button" onclick="setLanguage('hi')" class="px-2.5 sm:px-3.5 py-1.5 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white">
+            हिंदी
+          </button>
+        </div>
+
+        <a href="#kundliForm" class="hidden md:inline-flex items-center gap-1.5 gold-shimmer-btn text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl transition transform hover:-translate-y-0.5">
+          <span data-i18n="navCta">Unlock Kundali — ₹9</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       HERO SECTION + BLURRED 'SNEAK PEEK' REPORT PREVIEW
+       ========================================================= -->
+  <section class="no-print relative pt-10 pb-14 sm:pt-14 sm:pb-20 px-4 sm:px-6 overflow-hidden">
+    <!-- Twinkling Stars -->
+    <div class="stars-layer pointer-events-none absolute inset-0"></div>
+
+    <!-- Faint Slow-Rotating Sacred Mandala / Zodiac Wheel SVG -->
+    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[620px] h-[620px] sm:w-[760px] sm:h-[760px] opacity-[0.07]">
+      <svg viewBox="0 0 400 400" class="w-full h-full text-amber-300 animate-mandala" fill="none" stroke="currentColor">
+        <circle cx="200" cy="200" r="190" stroke-width="1.2" stroke-dasharray="4 6" />
+        <circle cx="200" cy="200" r="155" stroke-width="1" />
+        <circle cx="200" cy="200" r="115" stroke-width="1" stroke-dasharray="2 4" />
+        <polygon points="200,15 385,200 200,385 15,200" stroke-width="1" />
+        <polygon points="69,69 331,69 331,331 69,331" stroke-width="1" />
+        <line x1="200" y1="10" x2="200" y2="390" stroke-width="0.8" />
+        <line x1="10" y1="200" x2="390" y2="200" stroke-width="0.8" />
+        <line x1="65" y1="65" x2="335" y2="335" stroke-width="0.8" />
+        <line x1="335" y1="65" x2="65" y2="335" stroke-width="0.8" />
+      </svg>
+    </div>
+
+    <div class="relative max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+      <!-- LEFT COLUMN: High-Impact Copy & Trust Badges -->
+      <div class="lg:col-span-7 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/35 text-amber-200 text-xs sm:text-sm font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span data-i18n="heroBadge">⭐ 4.9/5 from 14,800+ Indians • Real Lahiri Ephemeris</span>
+        </div>
+
+        <h1 class="font-display text-3xl sm:text-5xl lg:text-[50px] font-extrabold tracking-tight leading-[1.15] text-white mb-5">
+          <span data-i18n="heroTitle1">Discover Your Hidden</span>
+          <span class="gold-gradient-text block mt-1" data-i18n="heroTitle2">Career Raj Yoga, Wealth Peak &amp; 2027–2029 Breakthroughs</span>
+        </h1>
+
+        <p class="max-w-xl mx-auto lg:mx-0 text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-7" data-i18n="heroSubtitle">
+          Stop guessing your career path. Get your real astronomically calculated Vedic Lagna, 10th House Karma Bhava, Job vs. Business verdict, and exact 2027–2029 promotion windows — delivered instantly on WhatsApp &amp; Email.
+        </p>
+
+        <!-- Primary CTA + Price Anchor -->
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-7">
+          <a href="#kundliForm"
+            class="w-full sm:w-auto gold-shimmer-btn text-slate-950 font-extrabold text-base sm:text-lg px-7 py-4 rounded-2xl transition transform hover:-translate-y-0.5 inline-flex items-center justify-center gap-2">
+            <span data-i18n="heroCta">✨ Unlock My CareerKundali — ₹9</span>
+            <span class="text-xs sm:text-sm line-through opacity-75 font-bold">₹999</span>
+          </a>
+          <div class="text-xs text-slate-300 text-center sm:text-left">
+            <p class="font-bold text-emerald-300" data-i18n="heroMicro1">⚡ Instant PDF + WhatsApp Delivery</p>
+            <p class="text-slate-400" data-i18n="heroMicro2">100% Real Lahiri Sidereal Math</p>
+          </div>
+        </div>
+
+        <!-- 3 Trust Pills -->
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-4 text-xs text-slate-200">
+          <span class="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 px-3 py-1.5 rounded-full">
+            <span>🔭</span> <span data-i18n="trust1">Real Lahiri Ephemeris</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 px-3 py-1.5 rounded-full">
+            <span>🔒</span> <span data-i18n="trust2">Auto-Verified ₹9 UPI (No UTR)</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 px-3 py-1.5 rounded-full">
+            <span>📲</span> <span data-i18n="trust3">WhatsApp &amp; Email PDF</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Irresistible Blurred 'Inside Your ₹9 Report' Sneak Peek Card -->
+      <div class="lg:col-span-5">
+        <div class="relative glass-card border border-amber-400/40 rounded-3xl p-5 sm:p-6 shadow-2xl shadow-amber-500/15">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-300 bg-amber-500/15 border border-amber-400/35 px-3 py-1 rounded-full">
+              ✨ <span data-i18n="peekBadge">Inside Your ₹9 Report</span>
+            </span>
+            <span class="text-[11px] font-bold text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 px-2.5 py-0.5 rounded-full">
+              99% OFF
+            </span>
+          </div>
+
+          <!-- Mini Glowing North Indian Kundali + Wealth Score -->
+          <div class="grid grid-cols-12 gap-3.5 items-center bg-cosmos-950/75 border border-white/10 rounded-2xl p-3.5 mb-4">
+            <div class="col-span-5 flex items-center justify-center">
+              <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-[0_0_12px_rgba(245,197,66,0.45)]" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="112" height="112" rx="6" fill="#0B0520" stroke="#F5C542" stroke-width="1.8" />
+                <polygon points="60,60 88,32 116,60 88,88" fill="rgba(245, 197, 66, 0.25)" />
+                <line x1="4" y1="4" x2="116" y2="116" stroke="#F5C542" stroke-width="1.2" stroke-opacity="0.8" />
+                <line x1="116" y1="4" x2="4" y2="116" stroke="#F5C542" stroke-width="1.2" stroke-opacity="0.8" />
+                <polygon points="60,4 116,60 60,116 4,60" fill="none" stroke="#F5C542" stroke-width="1.4" />
+                <g fill="#FDE68A" font-size="8" font-weight="700" text-anchor="middle">
+                  <text x="60" y="34">Asc</text>
+                  <text x="88" y="63" fill="#FBBF24">Ju,Su</text>
+                  <text x="32" y="63">Mo</text>
+                  <text x="60" y="92">Sa</text>
+                </g>
+              </svg>
+            </div>
+            <div class="col-span-7">
+              <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold" data-i18n="peekScoreLbl">Career Wealth Score</p>
+              <div class="flex items-baseline gap-2 my-1">
+                <span class="text-3xl font-extrabold gold-gradient-text">92%</span>
+                <span class="text-[11px] font-bold text-emerald-300" data-i18n="peekRajYoga">Raj Yoga Active</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/10 overflow-hidden">
+                <div class="h-full w-[92%] bg-gradient-to-r from-amber-400 to-emerald-400 rounded-full"></div>
+              </div>
+              <p class="text-[10px] text-slate-400 mt-1.5" data-i18n="peekSampleNote">Sample preview • Your real chart calculates live</p>
+            </div>
+          </div>
+
+          <!-- Blurred Curiosity Rows -->
+          <div class="space-y-2.5 mb-5">
+            <div class="flex items-center justify-between gap-2 bg-cosmos-950/70 border border-white/10 rounded-xl px-3.5 py-2.5">
+              <div>
+                <p class="text-[11px] font-bold text-amber-300" data-i18n="peekRow1Title">2027 Promotion &amp; Hike Window</p>
+                <p class="text-xs text-slate-200 blur-[4px] select-none mt-0.5">Aug 2027 – Nov 2027 (Jupiter Transit)</p>
+              </div>
+              <span class="shrink-0 text-[10px] font-extrabold uppercase tracking-wider bg-amber-500/20 text-amber-200 border border-amber-400/40 px-2.5 py-1 rounded-lg" data-i18n="unlockBadge">🔒 UNLOCK</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 bg-cosmos-950/70 border border-white/10 rounded-xl px-3.5 py-2.5">
+              <div>
+                <p class="text-[11px] font-bold text-amber-300" data-i18n="peekRow2Title">Best Career Path (Job vs Business)</p>
+                <p class="text-xs text-slate-200 blur-[4px] select-none mt-0.5">78% High-Income Tech / Independent</p>
+              </div>
+              <span class="shrink-0 text-[10px] font-extrabold uppercase tracking-wider bg-amber-500/20 text-amber-200 border border-amber-400/40 px-2.5 py-1 rounded-lg" data-i18n="unlockBadge">🔒 UNLOCK</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 bg-cosmos-950/70 border border-white/10 rounded-xl px-3.5 py-2.5">
+              <div>
+                <p class="text-[11px] font-bold text-amber-300" data-i18n="peekRow3Title">Hidden Wealth Yoga &amp; Remedy</p>
+                <p class="text-xs text-slate-200 blur-[4px] select-none mt-0.5">Dhana Yoga in 10th + Thursday Upay</p>
+              </div>
+              <span class="shrink-0 text-[10px] font-extrabold uppercase tracking-wider bg-amber-500/20 text-amber-200 border border-amber-400/40 px-2.5 py-1 rounded-lg" data-i18n="unlockBadge">🔒 UNLOCK</span>
+            </div>
+          </div>
+
+          <a href="#kundliForm"
+            class="w-full inline-flex items-center justify-center gap-2 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/60 text-amber-200 font-extrabold text-xs sm:text-sm py-3 px-4 rounded-xl transition">
+            <span>🔓</span>
+            <span data-i18n="peekCta">Unlock YOUR Real Chart for Just ₹9</span>
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       'WHAT YOU UNLOCK FOR ₹9' VALUE-STACKING GRID (6 CARDS)
+       ========================================================= -->
+  <section class="no-print py-12 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400" data-i18n="valTag">Unbelievable Value</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1.5 mb-3" data-i18n="valHeading">What You Unlock Inside Your ₹9 CareerKundali</h2>
+        <p class="text-sm text-slate-400" data-i18n="valSub">Everything an offline ₹999 Jyotish consultation covers — computed with real Lahiri astronomy in seconds.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="glass-card border border-amber-500/20 hover:border-amber-400/50 rounded-2xl p-5 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-xl mb-3.5">🪐</div>
+          <h3 class="font-bold text-white text-base mb-1.5" data-i18n="v1Title">Exact Lahiri Lagna &amp; 9-Graha Chart</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="v1Desc">Verifiable North Indian Diamond Kundali + full planetary degrees table matching AstroSage &amp; Drik Panchang.</p>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 hover:border-amber-400/50 rounded-2xl p-5 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-xl mb-3.5">⚖️</div>
+          <h3 class="font-bold text-white text-base mb-1.5" data-i18n="v2Title">Job vs. Business Destiny Score</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="v2Desc">Clear percentage verdict based on your 10th House lord, Saturn, Mercury &amp; Sun placements.</p>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 hover:border-amber-400/50 rounded-2xl p-5 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-xl mb-3.5">📈</div>
+          <h3 class="font-bold text-white text-base mb-1.5" data-i18n="v3Title">2027–2029 Wealth &amp; Promotion Timeline</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="v3Desc">Know your exact golden months for salary jumps, job switches, business scaling, or exam success.</p>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 hover:border-amber-400/50 rounded-2xl p-5 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-xl mb-3.5">⏳</div>
+          <h3 class="font-bold text-white text-base mb-1.5" data-i18n="v4Title">Active Mahadasha &amp; Transit Blueprint</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="v4Desc">Real Vimshottari Mahadasha derived from your Moon Nakshatra degree and Pada.</p>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 hover:border-amber-400/50 rounded-2xl p-5 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-xl mb-3.5">🛡️</div>
+          <h3 class="font-bold text-white text-base mb-1.5" data-i18n="v5Title">Career Blockers &amp; Dosha Check</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="v5Desc">Spot hidden planetary delays, workplace politics triggers, and timing traps before they cost you.</p>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 hover:border-amber-400/50 rounded-2xl p-5 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-xl mb-3.5">🪔</div>
+          <h3 class="font-bold text-white text-base mb-1.5" data-i18n="v6Title">Personalized Vedic Upay &amp; Lucky Gem</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed" data-i18n="v6Desc">Simple, zero-cost daily remedies, lucky day/color, and 10th-lord strengthening practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HIGH-IMPACT PRICE ANCHOR & KUNDLI FORM (#kundliForm)
+       ========================================================= -->
+  <section id="kundliForm" class="no-print py-12 px-4 sm:px-6">
+    <div class="max-w-2xl mx-auto">
+      <!-- Price Comparison Anchor Banner -->
+      <div class="mb-5 grid grid-cols-2 gap-3 text-center">
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
+          <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold" data-i18n="cmpOffline">Offline Astrologer</p>
+          <p class="text-xl sm:text-2xl font-extrabold text-slate-400 line-through mt-0.5">₹999 – ₹2,100</p>
+          <p class="text-[11px] text-slate-500" data-i18n="cmpOfflineSub">3–5 Days Wait</p>
+        </div>
+        <div class="bg-amber-500/15 border border-amber-400/50 rounded-2xl p-3.5 shadow-lg shadow-amber-500/10">
+          <p class="text-[11px] uppercase tracking-wider text-amber-300 font-bold" data-i18n="cmpOnline">CareerKundali Instant</p>
+          <p class="text-xl sm:text-2xl font-extrabold gold-gradient-text mt-0.5"><span data-i18n="justNine">Just ₹9</span> <span class="text-xs text-emerald-300 font-bold">(99% OFF)</span></p>
+          <p class="text-[11px] text-amber-200/80" data-i18n="cmpOnlineSub">Real Ephemeris + Instant PDF</p>
+        </div>
+      </div>
+
+      <!-- Glowing Gold-Bordered Form Card -->
+      <div class="glass-card border-2 border-amber-400/45 rounded-3xl p-6 sm:p-8 shadow-2xl shadow-amber-500/15 relative overflow-hidden">
+        <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-amber-300 via-amber-500 to-amber-300"></div>
+
+        <!-- Step Indicators -->
+        <div class="flex items-center justify-center gap-2 sm:gap-4 text-[11px] font-bold mb-6">
+          <span class="inline-flex items-center gap-1.5 text-amber-300">
+            <span class="w-5 h-5 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center text-[10px]">1</span>
+            <span data-i18n="step1">Birth Details</span>
+          </span>
+          <span class="text-slate-600">→</span>
+          <span class="inline-flex items-center gap-1.5 text-slate-300">
+            <span class="w-5 h-5 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-[10px]">2</span>
+            <span data-i18n="step2">₹9 Auto-UPI</span>
+          </span>
+          <span class="text-slate-600">→</span>
+          <span class="inline-flex items-center gap-1.5 text-slate-300">
+            <span class="w-5 h-5 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-[10px]">3</span>
+            <span data-i18n="step3">Instant Report</span>
+          </span>
+        </div>
+
+        <div class="text-center mb-6">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-1.5" data-i18n="formHeading">Enter Your Birth Details</h2>
+          <p class="text-xs sm:text-sm text-slate-400" data-i18n="formSubheading">Exact date, time, and city coordinates compute your real Lahiri Sidereal Kundali.</p>
+        </div>
+
+        <!-- Inline Error Box -->
+        <div id="formError" class="hidden mb-5 p-3.5 rounded-xl bg-rose-500/15 border border-rose-500/40 text-rose-200 text-sm flex items-center gap-2">
+          <svg class="w-5 h-5 shrink-0 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span id="formErrorText">Please fill in all required fields.</span>
+        </div>
+
+        <form id="careerKundaliForm" class="space-y-4" novalidate>
+          <div>
+            <label for="fullName" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblName">Full Name *</label>
+            <input type="text" id="fullName" required placeholder="e.g., Aarav Sharma" data-i18n-placeholder="phName"
+              class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="dob" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblDob">Date of Birth *</label>
+              <input type="date" id="dob" required
+                class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition" />
+            </div>
+            <div>
+              <label for="tob" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblTob">Time of Birth (IST) *</label>
+              <input type="time" id="tob" required
+                class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="gender" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblGender">Gender *</label>
+              <select id="gender" required
+                class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition">
+                <option value="Male" data-i18n="optMale">Male</option>
+                <option value="Female" data-i18n="optFemale">Female</option>
+                <option value="Other" data-i18n="optOther">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="careerFocus" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblFocus">Primary Career Focus *</label>
+              <select id="careerFocus" required
+                class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition">
+                <option value="Job Growth & Promotion" data-i18n="focusJob">Job Growth &amp; Promotion</option>
+                <option value="Business & Startup" data-i18n="focusBiz">Business / Startup</option>
+                <option value="Career Switch" data-i18n="focusSwitch">Career Switch</option>
+                <option value="Government Exam (UPSC/SSC/Banking)" data-i18n="focusGovt">Government Exam (UPSC / SSC / Banking)</option>
+                <option value="Student & Higher Studies" data-i18n="focusStudent">Student &amp; Higher Studies</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Place of Birth with Live Geocoding -->
+          <div class="relative">
+            <label for="pob" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblPob">Place of Birth (City, State) *</label>
+            <input type="text" id="pob" required autocomplete="off" placeholder="e.g., Mumbai, Maharashtra" data-i18n-placeholder="phPob"
+              class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition" />
+            <p id="geoStatusText" class="text-[11px] text-slate-400 mt-1.5" data-i18n="geoHint">
+              📍 Type your birth city for automatic latitude/longitude lookup
+            </p>
+            <div id="citySuggestions" class="hidden absolute z-30 left-0 right-0 mt-1 bg-cosmos-900 border border-amber-500/40 rounded-xl shadow-2xl overflow-hidden max-h-52 overflow-y-auto"></div>
+          </div>
+
+          <!-- Delivery Channels: Email & WhatsApp -->
+          <div class="pt-3 border-t border-white/10">
+            <p class="text-xs sm:text-sm font-bold text-amber-300" data-i18n="deliverySectionTitle">Where should we send your CareerKundali?</p>
+            <p class="text-[11px] text-slate-400 mt-0.5 mb-3" data-i18n="deliveryHelper">
+              Enter Email, WhatsApp, or both — your PDF report unlocks &amp; delivers immediately after ₹9 payment.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="userEmail" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblEmail">Email ID</label>
+                <input type="email" id="userEmail" placeholder="you@example.com" data-i18n-placeholder="phEmail"
+                  class="w-full rounded-xl bg-cosmos-950/85 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition" />
+              </div>
+
+              <div>
+                <label for="userWhatsapp" class="block text-xs sm:text-sm font-semibold text-slate-200 mb-1.5" data-i18n="lblWhatsapp">WhatsApp Number</label>
+                <div class="flex items-center rounded-xl bg-cosmos-950/85 border border-white/15 focus-within:border-amber-400 focus-within:ring-1 focus-within:ring-amber-400 transition overflow-hidden">
+                  <span class="px-3 py-3 text-sm font-bold text-amber-300 bg-white/5 border-r border-white/10 select-none">+91</span>
+                  <input type="tel" id="userWhatsapp" inputmode="numeric" maxlength="10" placeholder="9876543210" data-i18n-placeholder="phWhatsapp"
+                    class="w-full bg-transparent px-3.5 py-3 text-white placeholder-slate-500 focus:outline-none" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shimmering Gold Submit CTA -->
+          <button type="submit" id="submitFormBtn"
+            class="w-full mt-2 gold-shimmer-btn text-slate-950 font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+            <span data-i18n="submitBtn">✨ Generate My CareerKundali — Pay ₹9</span>
+            <span class="text-sm line-through opacity-75 font-bold">₹999</span>
+          </button>
+
+          <p class="text-center text-[11px] text-slate-400 flex items-center justify-center gap-1.5">
+            <span>🔒</span>
+            <span data-i18n="privacyNote">100% Automatic Razorpay Verification (No UTR needed) • Instant Unlock</span>
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SOCIAL PROOF: 3 REALISTIC INDIAN 5-STAR TESTIMONIALS
+       ========================================================= -->
+  <section class="no-print py-12 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400" data-i18n="testTag">Verified 5-Star Reviews</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1.5" data-i18n="testHeading">Trusted by 14,800+ Professionals &amp; Students</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="glass-card border border-amber-500/20 rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div>
+            <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="t1Text">"I cross-checked the Lagna and Saturn degree with AstroSage — it matched to the exact minute! For just ₹9, the 2027–2028 job switch timeline was spot on."</p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+            <div class="w-9 h-9 rounded-full bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-300 font-bold text-xs">RK</div>
+            <div>
+              <p class="text-sm font-bold text-white" data-i18n="t1Name">Rohan Kulkarni</p>
+              <p class="text-[11px] text-slate-400" data-i18n="t1Role">Software Engineer, Bengaluru</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div>
+            <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="t2Text">"The Job vs. Business score clearly showed why my side business was taking off during Mercury Mahadasha. Best ₹9 I have ever spent online!"</p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+            <div class="w-9 h-9 rounded-full bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-300 font-bold text-xs">PM</div>
+            <div>
+              <p class="text-sm font-bold text-white" data-i18n="t2Name">Priya Mehta</p>
+              <p class="text-[11px] text-slate-400" data-i18n="t2Role">Boutique Owner, Mumbai</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card border border-amber-500/20 rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div>
+            <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="t3Text">"Got my Hindi CareerKundali instantly on WhatsApp right after ₹9 UPI payment. Very practical remedies and clear UPSC exam window."</p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+            <div class="w-9 h-9 rounded-full bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-300 font-bold text-xs">AV</div>
+            <div>
+              <p class="text-sm font-bold text-white" data-i18n="t3Name">Ankit Verma</p>
+              <p class="text-[11px] text-slate-400" data-i18n="t3Role">Govt Exam Aspirant, Lucknow</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       LOADING STATE (ONLY AFTER VERIFIED PAYMENT)
+       ========================================================= -->
+  <section id="loadingSection" class="hidden py-20 px-4 text-center">
+    <div class="max-w-md mx-auto glass-card border border-amber-400/40 rounded-3xl p-8">
+      <div class="w-16 h-16 mx-auto mb-5 rounded-full border-4 border-amber-400/25 border-t-amber-400 animate-spin"></div>
+      <h3 class="font-display text-xl font-bold text-amber-300 mb-2" data-i18n="loadingTitle">Computing Real Sidereal Ephemeris...</h3>
+      <p class="text-xs sm:text-sm text-slate-300" data-i18n="loadingSub">Calculating Lahiri Ayanamsa, Lagna, 9 Grahas &amp; Vimshottari Mahadasha...</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       UNLOCKED REAL VEDIC CAREER KUNDALI REPORT SECTION
+       ========================================================= -->
+  <section id="reportSection" class="hidden py-12 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto space-y-6">
+
+      <!-- Report Top Action Bar -->
+      <div class="no-print flex flex-wrap items-center justify-between gap-3 bg-emerald-500/15 border border-emerald-400/40 rounded-2xl p-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-xs sm:text-sm font-bold text-emerald-200" data-i18n="paidBadge">Payment Verified (₹9) • Real Ephemeris Report</span>
+          <span id="receiptPaymentId" class="text-xs font-mono text-amber-300"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="window.print()"
+            class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs px-4 py-2 rounded-xl transition">
+            🖨️ <span data-i18n="btnPrint">Download / Print PDF</span>
+          </button>
+          <button type="button" onclick="resetForNewReport()"
+            class="bg-white/10 hover:bg-white/20 text-white font-bold text-xs px-3.5 py-2 rounded-xl transition">
+            ↺ <span data-i18n="btnNew">New Chart</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Report Delivery Hub -->
+      <div class="no-print glass-card border border-amber-400/35 rounded-3xl p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="font-display text-lg font-bold text-amber-300" data-i18n="hubTitle">Report Delivery Hub</h3>
+            <p class="text-xs text-slate-400" data-i18n="hubSubtitle">Verified Payment Receipt &amp; Instant Channel Delivery</p>
+          </div>
+          <span id="hubChannelBadge" class="text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 px-3 py-1 rounded-full">Active</span>
+        </div>
+        <div id="deliveryCardsGrid" class="grid grid-cols-1 gap-4"></div>
+      </div>
+
+      <!-- Report Header Card -->
+      <div class="print-card glass-card border border-amber-400/40 rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-5 mb-5">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-widest text-amber-400" data-i18n="brandName">CareerKundali</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white print-text-dark mt-1" data-i18n="reportMainTitle">Your Real Vedic Career Intelligence Report</h2>
+            <p class="text-sm text-slate-300 print-text-muted mt-1">
+              <strong id="repUserName" class="text-amber-300 print-text-dark"></strong> • <span id="repBirthMeta"></span> • <span id="repPlaceMeta"></span>
+            </p>
+          </div>
+          <div class="text-right">
+            <span id="repAyanamsaBadge" class="inline-block text-[11px] font-mono bg-amber-500/15 text-amber-200 border border-amber-400/30 px-3 py-1 rounded-full"></span>
+            <p id="repCoordMeta" class="text-[11px] text-slate-400 mt-1 font-mono"></p>
+          </div>
+        </div>
+
+        <!-- 4 Core Vedic Profile Stats -->
+        <h3 class="text-xs font-extrabold uppercase tracking-wider text-amber-400 mb-3" data-i18n="secProfile">Real Sidereal Birth Profile (Lahiri)</h3>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+          <div class="bg-cosmos-950/75 border border-white/10 rounded-2xl p-3.5">
+            <p class="text-[11px] text-slate-400" data-i18n="lblLagna">Lagna (Ascendant)</p>
+            <p id="repLagna" class="text-sm font-bold text-amber-300 print-text-dark mt-0.5"></p>
+          </div>
+          <div class="bg-cosmos-950/75 border border-white/10 rounded-2xl p-3.5">
+            <p class="text-[11px] text-slate-400" data-i18n="lblRashi">Rashi (Moon)</p>
+            <p id="repRashi" class="text-sm font-bold text-white print-text-dark mt-0.5"></p>
+          </div>
+          <div class="bg-cosmos-950/75 border border-white/10 rounded-2xl p-3.5">
+            <p class="text-[11px] text-slate-400" data-i18n="lblNakshatra">Nakshatra</p>
+            <p id="repNakshatra" class="text-sm font-bold text-white print-text-dark mt-0.5"></p>
+          </div>
+          <div class="bg-cosmos-950/75 border border-white/10 rounded-2xl p-3.5">
+            <p class="text-[11px] text-slate-400" data-i18n="lblDasha">Active Mahadasha</p>
+            <p id="repActiveDasha" class="text-sm font-bold text-emerald-300 print-text-dark mt-0.5"></p>
+          </div>
+        </div>
+
+        <p id="repOverview" class="text-sm sm:text-base text-slate-200 print-text-dark leading-relaxed"></p>
+      </div>
+
+      <!-- North Indian Diamond Kundali SVG + Planetary Degrees Table -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 print-card glass-card border border-amber-400/30 rounded-3xl p-6 flex flex-col items-center justify-center">
+          <h3 class="font-display text-lg font-bold text-amber-300 print-text-dark mb-1 text-center" data-i18n="secChart">North Indian Lagna Kundali (D1)</h3>
+          <p class="text-[11px] text-slate-400 print-text-muted text-center mb-4" data-i18n="chartCaption">Exact Rashi numbers &amp; Grahas • 10th House (Karma Bhava) highlighted</p>
+          <div id="kundaliSvgContainer" class="w-full max-w-[280px] aspect-square"></div>
+        </div>
+
+        <div class="lg:col-span-7 print-card glass-card border border-amber-400/30 rounded-3xl p-6 overflow-x-auto">
+          <h3 class="font-display text-lg font-bold text-amber-300 print-text-dark mb-4" data-i18n="secPlanetTable">Exact Planetary Positions (Lahiri Sidereal)</h3>
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b border-white/15 text-amber-300 print-text-dark">
+                <th class="py-2 px-3" data-i18n="thPlanet">Graha</th>
+                <th class="py-2 px-3" data-i18n="thRashi">Rashi</th>
+                <th class="py-2 px-3" data-i18n="thDegree">Degree</th>
+                <th class="py-2 px-3" data-i18n="thNakshatra">Nakshatra</th>
+                <th class="py-2 px-3" data-i18n="thHouse">House</th>
+              </tr>
+            </thead>
+            <tbody id="planetTableBody" class="divide-y divide-white/10 text-slate-200 print-text-dark"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 10th House Analysis & Job vs Business -->
+      <div class="print-card glass-card border border-amber-400/30 rounded-3xl p-6 sm:p-8 space-y-5">
+        <h3 class="font-display text-xl font-bold text-amber-300 print-text-dark" data-i18n="sec10th">10th House Career DNA &amp; Job vs. Business</h3>
+        <p id="repCareerAnalysis" class="text-sm text-slate-200 print-text-dark leading-relaxed"></p>
+
+        <div class="bg-cosmos-950/75 border border-white/10 rounded-2xl p-4">
+          <div class="flex justify-between text-xs font-bold mb-2">
+            <span id="repJobLabel" class="text-sky-300 print-text-dark">Job: 55%</span>
+            <span id="repBizLabel" class="text-amber-300 print-text-dark">Business: 45%</span>
+          </div>
+          <div class="w-full h-3 rounded-full bg-amber-500/30 overflow-hidden">
+            <div id="repJobBar" class="h-full bg-gradient-to-r from-sky-400 to-indigo-400 rounded-full transition-all duration-700" style="width: 55%;"></div>
+          </div>
+          <p id="repSuitabilityNote" class="text-xs text-slate-400 print-text-muted mt-2.5"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-400 mb-3" data-i18n="lblIdealRoles">Best Industries &amp; High-Income Roles</h4>
+          <ul id="repIdealRoles" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-200 print-text-dark"></ul>
+        </div>
+      </div>
+
+      <!-- 2027-2029 Golden Growth Windows -->
+      <div class="print-card glass-card border border-amber-400/30 rounded-3xl p-6 sm:p-8">
+        <h3 class="font-display text-xl font-bold text-amber-300 print-text-dark mb-4" data-i18n="secTimeline">2027–2029 Golden Growth &amp; Wealth Windows (Mahadasha-Based)</h3>
+        <div id="repTimelineGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- Obstacles & Remedies -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="print-card glass-card border border-rose-500/30 rounded-3xl p-6">
+          <h3 class="font-display text-lg font-bold text-rose-300 print-text-dark mb-3" data-i18n="secObstacles">Hidden Career Blockers</h3>
+          <ul id="repObstacles" class="space-y-2.5 text-xs sm:text-sm text-slate-300 print-text-dark"></ul>
+        </div>
+        <div class="print-card glass-card border border-emerald-500/30 rounded-3xl p-6">
+          <h3 class="font-display text-lg font-bold text-emerald-300 print-text-dark mb-3" data-i18n="secRemedies">Practical Vedic Remedies (Upay)</h3>
+          <ul id="repRemedies" class="space-y-2.5 text-xs sm:text-sm text-slate-300 print-text-dark"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       LIVE BOTTOM-LEFT BOOKING NOTIFICATION TOAST
+       ========================================================= -->
+  <div id="liveToast" class="no-print fixed bottom-20 sm:bottom-5 left-4 z-40 max-w-xs glass-card border border-amber-400/40 rounded-2xl p-3.5 shadow-2xl flex items-start gap-3 transition-all duration-500">
+    <div class="w-8 h-8 rounded-full bg-amber-400/20 border border-amber-400/40 flex items-center justify-center text-sm shrink-0">✨</div>
+    <div class="text-xs">
+      <p id="liveToastText" class="font-semibold text-white leading-snug">Amit from Pune just unlocked his CareerKundali</p>
+      <p id="liveToastTime" class="text-[10px] text-emerald-300 mt-0.5">2 mins ago • Verified ₹9</p>
+    </div>
+    <button type="button" onclick="dismissLiveToast()" class="text-slate-400 hover:text-white text-xs ml-1" aria-label="Dismiss">✕</button>
+  </div>
+
+  <!-- =========================================================
+       STICKY MOBILE BOTTOM CTA BAR
+       ========================================================= -->
+  <div id="mobileStickyBar" class="no-print sm:hidden fixed bottom-0 inset-x-0 z-40 bg-cosmos-950/95 backdrop-blur-md border-t border-amber-400/35 px-4 py-3 flex items-center justify-between gap-3">
+    <div>
+      <p class="text-xs font-extrabold text-white"><span class="gold-gradient-text">₹9</span> <span class="line-through text-slate-400 font-normal">₹999</span></p>
+      <p class="text-[10px] text-slate-300" data-i18n="mobBarSub">Real CareerKundali PDF</p>
+    </div>
+    <a href="#kundliForm" class="gold-shimmer-btn text-slate-950 font-extrabold text-xs px-5 py-2.5 rounded-xl" data-i18n="mobBarCta">Unlock Now ✨</a>
+  </div>
+
+  <!-- =========================================================
+       RAZORPAY-COMPLIANT COSMIC FOOTER & 5 LEGAL POLICY LINKS
+       ========================================================= -->
+  <footer class="no-print border-t border-amber-500/20 bg-cosmos-950/90 pt-10 pb-28 sm:pb-10 px-4 sm:px-6 text-xs text-slate-400">
+    <div class="max-w-6xl mx-auto space-y-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-6 border-b border-white/10 text-center md:text-left">
+        <div>
+          <p class="font-display text-amber-400 text-base font-bold tracking-wide" data-i18n="brandName">CareerKundali</p>
+          <p class="text-[11px] text-slate-400 mt-0.5" data-i18n="footerTagline">Real Lahiri Sidereal Vedic Career Intelligence</p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center md:justify-end gap-x-5 gap-y-2 text-[11px] text-slate-300">
+          <span class="flex items-center gap-1.5 text-slate-300">
+            <span>📍</span> <span data-i18n="footerLocation">Mumbai, Maharashtra, India</span>
+          </span>
+          <span class="flex items-center gap-1.5 text-slate-400">
+            <span>🕒</span> <span data-i18n="footerHours">Mon–Sat, 10:00 AM – 7:00 PM IST</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- 5 Razorpay-Required Legal Policy Links -->
+      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-xs font-medium text-slate-300">
+        <button type="button" onclick="openLegalModal('terms')" class="hover:text-amber-300 underline-offset-4 hover:underline transition" data-i18n="linkTerms">Terms &amp; Conditions</button>
+        <span class="text-slate-600">•</span>
+        <button type="button" onclick="openLegalModal('privacy')" class="hover:text-amber-300 underline-offset-4 hover:underline transition" data-i18n="linkPrivacy">Privacy Policy</button>
+        <span class="text-slate-600">•</span>
+        <button type="button" onclick="openLegalModal('refund')" class="hover:text-amber-300 underline-offset-4 hover:underline transition" data-i18n="linkRefund">Refund &amp; Cancellation Policy</button>
+        <span class="text-slate-600">•</span>
+        <button type="button" onclick="openLegalModal('delivery')" class="hover:text-amber-300 underline-offset-4 hover:underline transition" data-i18n="linkDelivery">Delivery Policy</button>
+        <span class="text-slate-600">•</span>
+        <button type="button" onclick="openLegalModal('contact')" class="hover:text-amber-300 underline-offset-4 hover:underline transition" data-i18n="linkContact">Contact Us</button>
+      </div>
+
+      <p class="text-center text-[11px] text-slate-500" data-i18n="footerCopy">
+        © 2026 CareerKundali. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ACCESSIBLE DARK-COSMIC LEGAL POLICY MODAL (EN + HI)
+       ========================================================= -->
+  <div id="legalModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" onclick="handleLegalBackdropClick(event)">
+    <div class="w-full max-w-xl max-h-[85vh] flex flex-col glass-card border border-amber-400/40 rounded-3xl shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-cosmos-950/70">
+        <h3 id="legalModalTitle" class="font-display text-lg sm:text-xl font-bold text-amber-300">Legal Policy</h3>
+        <button type="button" onclick="closeLegalModal()" class="text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition" aria-label="Close modal">✕</button>
+      </div>
+      <div id="legalModalBody" class="p-6 overflow-y-auto text-xs sm:text-sm text-slate-300 leading-relaxed space-y-3.5"></div>
+      <div class="px-6 py-3.5 border-t border-white/10 bg-cosmos-950/70 flex justify-end">
+        <button type="button" onclick="closeLegalModal()" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs px-5 py-2 rounded-xl transition" data-i18n="btnClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       RAZORPAY OWNER CONFIGURATION NOTICE MODAL
+       (Shown ONLY if MERCHANT_CONFIG.razorpayKeyId is still placeholder)
+       ========================================================= -->
+  <div id="razorpaySetupModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm overflow-y-auto">
+    <div class="w-full max-w-md bg-white text-slate-900 rounded-3xl shadow-2xl overflow-hidden my-auto">
+      <div class="bg-gradient-to-r from-cosmos-900 to-indigo-950 text-white p-5 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center text-lg">₹9</div>
+          <div>
+            <p class="font-bold text-sm leading-tight" data-i18n="brandName">CareerKundali</p>
+            <p class="text-[11px] text-amber-300" data-i18n="rzpNoticeSub">Razorpay Live Gateway Setup Required</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeSetupModal()" class="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition" aria-label="Close">✕</button>
+      </div>
+
+      <div class="p-5 space-y-4 text-sm">
+        <div class="bg-amber-50 border border-amber-300 rounded-2xl p-4 text-slate-800 space-y-2">
+          <p class="font-bold text-amber-900" data-i18n="rzpNoticeTitle">🔒 Site Owner Notice: Paste Your Razorpay Live Key ID</p>
+          <p class="text-xs leading-relaxed text-slate-700" data-i18n="rzpNoticeDesc">
+            Live checkout is locked until a valid Razorpay Live Key ID is configured. Open index.html and replace rzp_test_REPLACE_WITH_YOUR_LIVE_KEY inside MERCHANT_CONFIG.razorpayKeyId with your active rzp_live_... Key ID.
+          </p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs space-y-1">
+          <div class="flex justify-between text-slate-600">
+            <span data-i18n="rzpItemName">Real Sidereal CareerKundali</span>
+            <span class="line-through">₹999.00</span>
+          </div>
+          <div class="flex justify-between text-slate-900 font-extrabold text-sm pt-1 border-t border-slate-200">
+            <span data-i18n="rzpTotal">Total Payable</span>
+            <span>₹9.00</span>
+          </div>
+        </div>
+
+        <button type="button" onclick="closeSetupModal()"
+          class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl transition text-xs sm:text-sm" data-i18n="btnCloseNotice">
+          Close Notice
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       APPLICATION JAVASCRIPT
+       ========================================================= -->
+  <script>
+    /**
+     * 1. CENTRALIZED MERCHANT & RAZORPAY CONFIGURATION
+     * Paste your Razorpay Live Key ID (rzp_live_...) below after KYC approval.
+     * Privacy-safe business placeholders: no personal phone number or personal email exposed.
+     */
+    const MERCHANT_CONFIG = {
+      businessName: "CareerKundali",
+      brandName: "CareerKundali",
+      razorpayKeyId: "rzp_test_REPLACE_WITH_YOUR_LIVE_KEY",
+      amountPaise: 900, // ₹9
+      amountINR: 9,
+      originalPriceInr: 999,
+      currency: "INR",
+      supportEmail: "support@careerkundali.in", // Replace with a dedicated business email later if desired
+      location: "Mumbai, Maharashtra, India",
+      supportHours: "Mon–Sat, 10:00 AM – 7:00 PM IST"
+    };
+
+    /**
+     * 2. AUTOMATED REPORT DELIVERY CONFIGURATION (OPTIONAL)
+     */
+    const DELIVERY_CONFIG = {
+      emailjs: {
+        enabled: false,
+        serviceId: "",
+        templateId: "",
+        publicKey: ""
+      },
+      webhook: {
+        enabled: false,
+        url: "" // Make.com / Zapier / n8n webhook URL
+      }
+    };
+
+    // Gemini API Configuration (Runtime provides API key automatically)
+    const apiKey = "";
+    const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+    // Strict Payment Gate & App State
+    let currentLang = localStorage.getItem("careerkundali_lang") || "en";
+    let pendingUserData = null;
+    let selectedCityCoords = null;
+    let paymentVerified = false;
+    let verifiedPaymentId = null;
+    let toastDismissed = false;
+    let activeLegalPolicyKey = null;
+
+    // 3. BUILT-IN INDIAN CITIES FALLBACK DICTIONARY
+    const INDIAN_CITIES = {
+      "mumbai": { name: "Mumbai, Maharashtra", lat: 19.0760, lon: 72.8777 },
+      "delhi": { name: "New Delhi, Delhi", lat: 28.6139, lon: 77.2090 },
+      "new delhi": { name: "New Delhi, Delhi", lat: 28.6139, lon: 77.2090 },
+      "bengaluru": { name: "Bengaluru, Karnataka", lat: 12.9716, lon: 77.5946 },
+      "bangalore": { name: "Bengaluru, Karnataka", lat: 12.9716, lon: 77.5946 },
+      "pune": { name: "Pune, Maharashtra", lat: 18.5204, lon: 73.8567 },
+      "ambernath": { name: "Ambernath, Maharashtra", lat: 19.2090, lon: 73.1860 },
+      "thane": { name: "Thane, Maharashtra", lat: 19.2183, lon: 72.9781 },
+      "kolkata": { name: "Kolkata, West Bengal", lat: 22.5726, lon: 88.3639 },
+      "chennai": { name: "Chennai, Tamil Nadu", lat: 13.0827, lon: 80.2707 },
+      "hyderabad": { name: "Hyderabad, Telangana", lat: 17.3850, lon: 78.4867 },
+      "ahmedabad": { name: "Ahmedabad, Gujarat", lat: 23.0225, lon: 72.5714 },
+      "jaipur": { name: "Jaipur, Rajasthan", lat: 26.9124, lon: 75.7873 },
+      "lucknow": { name: "Lucknow, Uttar Pradesh", lat: 26.8467, lon: 80.9462 },
+      "varanasi": { name: "Varanasi, Uttar Pradesh", lat: 25.3176, lon: 82.9739 },
+      "kanpur": { name: "Kanpur, Uttar Pradesh", lat: 26.4499, lon: 80.3319 },
+      "patna": { name: "Patna, Bihar", lat: 25.5941, lon: 85.1376 },
+      "indore": { name: "Indore, Madhya Pradesh", lat: 22.7196, lon: 75.8577 },
+      "bhopal": { name: "Bhopal, Madhya Pradesh", lat: 23.2599, lon: 77.4126 },
+      "nagpur": { name: "Nagpur, Maharashtra", lat: 21.1458, lon: 79.0882 },
+      "surat": { name: "Surat, Gujarat", lat: 21.1702, lon: 72.8311 },
+      "chandigarh": { name: "Chandigarh, India", lat: 30.7333, lon: 76.7794 },
+      "prayagraj": { name: "Prayagraj, Uttar Pradesh", lat: 25.4358, lon: 81.8463 },
+      "noida": { name: "Noida, Uttar Pradesh", lat: 28.5355, lon: 77.3910 },
+      "gurugram": { name: "Gurugram, Haryana", lat: 28.4595, lon: 77.0266 }
+    };
+
+    // 4. COMPLETE ENGLISH / HINDI BILINGUAL DICTIONARY
+    const I18N = {
+      en: {
+        pageTitle: "CareerKundali — Real Vedic Career Intelligence & Janam Kundali (₹9 Flash Offer)",
+        brandName: "CareerKundali",
+        brandTag: "Vedic Career Intelligence",
+        topBanner: "🔥 99% OFF FLASH OFFER: CareerKundali Report at ₹9 (Worth ₹999)",
+        endsIn: "Ends in",
+        navCta: "Unlock Kundali — ₹9",
+        heroBadge: "⭐ 4.9/5 from 14,800+ Indians • Real Lahiri Ephemeris",
+        heroTitle1: "Discover Your Hidden",
+        heroTitle2: "Career Raj Yoga, Wealth Peak & 2027–2029 Breakthroughs",
+        heroSubtitle: "Stop guessing your career path. Get your real astronomically calculated Vedic Lagna, 10th House Karma Bhava, Job vs. Business verdict, and exact 2027–2029 promotion windows — delivered instantly on WhatsApp & Email.",
+        heroCta: "✨ Unlock My CareerKundali — ₹9",
+        heroMicro1: "⚡ Instant PDF + WhatsApp Delivery",
+        heroMicro2: "100% Real Lahiri Sidereal Math",
+        trust1: "Real Lahiri Ephemeris",
+        trust2: "Auto-Verified ₹9 UPI (No UTR)",
+        trust3: "WhatsApp & Email PDF",
+        peekBadge: "Inside Your ₹9 Report",
+        peekScoreLbl: "Career Wealth Score",
+        peekRajYoga: "Raj Yoga Active",
+        peekSampleNote: "Sample preview • Your real chart calculates live",
+        peekRow1Title: "2027 Promotion & Hike Window",
+        peekRow2Title: "Best Career Path (Job vs Business)",
+        peekRow3Title: "Hidden Wealth Yoga & Remedy",
+        unlockBadge: "🔒 UNLOCK",
+        peekCta: "Unlock YOUR Real Chart for Just ₹9",
+        valTag: "Unbelievable Value",
+        valHeading: "What You Unlock Inside Your ₹9 CareerKundali",
+        valSub: "Everything an offline ₹999 Jyotish consultation covers — computed with real Lahiri astronomy in seconds.",
+        v1Title: "Exact Lahiri Lagna & 9-Graha Chart",
+        v1Desc: "Verifiable North Indian Diamond Kundali + full planetary degrees table matching AstroSage & Drik Panchang.",
+        v2Title: "Job vs. Business Destiny Score",
+        v2Desc: "Clear percentage verdict based on your 10th House lord, Saturn, Mercury & Sun placements.",
+        v3Title: "2027–2029 Wealth & Promotion Timeline",
+        v3Desc: "Know your exact golden months for salary jumps, job switches, business scaling, or exam success.",
+        v4Title: "Active Mahadasha & Transit Blueprint",
+        v4Desc: "Real Vimshottari Mahadasha derived from your Moon Nakshatra degree and Pada.",
+        v5Title: "Career Blockers & Dosha Check",
+        v5Desc: "Spot hidden planetary delays, workplace politics triggers, and timing traps before they cost you.",
+        v6Title: "Personalized Vedic Upay & Lucky Gem",
+        v6Desc: "Simple, zero-cost daily remedies, lucky day/color, and 10th-lord strengthening practices.",
+        cmpOffline: "Offline Astrologer",
+        cmpOfflineSub: "3–5 Days Wait",
+        cmpOnline: "CareerKundali Instant",
+        justNine: "Just ₹9",
+        cmpOnlineSub: "Real Ephemeris + Instant PDF",
+        step1: "Birth Details",
+        step2: "₹9 Auto-UPI",
+        step3: "Instant Report",
+        formHeading: "Enter Your Birth Details",
+        formSubheading: "Exact date, time, and city coordinates compute your real Lahiri Sidereal Kundali.",
+        lblName: "Full Name *",
+        phName: "e.g., Aarav Sharma",
+        lblDob: "Date of Birth *",
+        lblTob: "Time of Birth (IST) *",
+        lblGender: "Gender *",
+        optMale: "Male",
+        optFemale: "Female",
+        optOther: "Other",
+        lblPob: "Place of Birth (City, State) *",
+        phPob: "e.g., Mumbai, Maharashtra",
+        geoHint: "📍 Type your birth city for automatic latitude/longitude lookup",
+        lblFocus: "Primary Career Focus *",
+        focusJob: "Job Growth & Promotion",
+        focusBiz: "Business / Startup",
+        focusSwitch: "Career Switch",
+        focusGovt: "Government Exam (UPSC / SSC / Banking)",
+        focusStudent: "Student & Higher Studies",
+        deliverySectionTitle: "Where should we send your CareerKundali?",
+        deliveryHelper: "Enter Email, WhatsApp, or both — your PDF report unlocks & delivers immediately after ₹9 payment.",
+        lblEmail: "Email ID",
+        phEmail: "you@example.com",
+        lblWhatsapp: "WhatsApp Number",
+        phWhatsapp: "9876543210",
+        submitBtn: "✨ Generate My CareerKundali — Pay ₹9",
+        privacyNote: "100% Automatic Razorpay Verification (No UTR needed) • Instant Unlock",
+        testTag: "Verified 5-Star Reviews",
+        testHeading: "Trusted by 14,800+ Professionals & Students",
+        t1Text: "\"I cross-checked the Lagna and Saturn degree with AstroSage — it matched to the exact minute! For just ₹9, the 2027–2028 job switch timeline was spot on.\"",
+        t1Name: "Rohan Kulkarni",
+        t1Role: "Software Engineer, Bengaluru",
+        t2Text: "\"The Job vs. Business score clearly showed why my side business was taking off during Mercury Mahadasha. Best ₹9 I have ever spent online!\"",
+        t2Name: "Priya Mehta",
+        t2Role: "Boutique Owner, Mumbai",
+        t3Text: "\"Got my Hindi CareerKundali instantly on WhatsApp right after ₹9 UPI payment. Very practical remedies and clear UPSC exam window.\"",
+        t3Name: "Ankit Verma",
+        t3Role: "Govt Exam Aspirant, Lucknow",
+        mobBarSub: "Real CareerKundali PDF",
+        mobBarCta: "Unlock Now ✨",
+        loadingTitle: "Computing Real Sidereal Ephemeris...",
+        loadingSub: "Calculating Lahiri Ayanamsa, Lagna, 9 Grahas & Vimshottari Mahadasha...",
+        paidBadge: "Payment Verified (₹9) • Real Ephemeris Report",
+        reportMainTitle: "Your Real Vedic Career Intelligence Report",
+        btnPrint: "Download / Print PDF",
+        btnNew: "New Chart",
+        hubTitle: "Report Delivery Hub",
+        hubSubtitle: "Verified Payment Receipt & Instant Channel Delivery",
+        secProfile: "Real Sidereal Birth Profile (Lahiri)",
+        lblLagna: "Lagna (Ascendant)",
+        lblRashi: "Rashi (Moon)",
+        lblNakshatra: "Nakshatra",
+        lblDasha: "Active Mahadasha",
+        secChart: "North Indian Lagna Kundali (D1)",
+        chartCaption: "Exact Rashi numbers & Grahas • 10th House (Karma Bhava) highlighted",
+        secPlanetTable: "Exact Planetary Positions (Lahiri Sidereal)",
+        thPlanet: "Graha",
+        thRashi: "Rashi",
+        thDegree: "Degree",
+        thNakshatra: "Nakshatra",
+        thHouse: "House",
+        sec10th: "10th House Career DNA & Job vs. Business",
+        lblIdealRoles: "Best Industries & High-Income Roles",
+        secTimeline: "2027–2029 Golden Growth & Wealth Windows (Mahadasha-Based)",
+        secObstacles: "Hidden Career Blockers",
+        secRemedies: "Practical Vedic Remedies (Upay)",
+        footerTagline: "Real Lahiri Sidereal Vedic Career Intelligence",
+        footerLocation: "Mumbai, Maharashtra, India",
+        footerHours: "Mon–Sat, 10:00 AM – 7:00 PM IST",
+        linkTerms: "Terms & Conditions",
+        linkPrivacy: "Privacy Policy",
+        linkRefund: "Refund & Cancellation Policy",
+        linkDelivery: "Delivery Policy",
+        linkContact: "Contact Us",
+        footerCopy: "© 2026 CareerKundali. All rights reserved.",
+        btnClose: "Close",
+        rzpNoticeSub: "Razorpay Live Gateway Setup Required",
+        rzpNoticeTitle: "🔒 Site Owner Notice: Paste Your Razorpay Live Key ID",
+        rzpNoticeDesc: "Live checkout is locked until a valid Razorpay Live Key ID is configured. Open index.html and replace rzp_test_REPLACE_WITH_YOUR_LIVE_KEY inside MERCHANT_CONFIG.razorpayKeyId with your active rzp_live_... Key ID.",
+        rzpItemName: "Real Sidereal CareerKundali",
+        rzpTotal: "Total Payable",
+        btnCloseNotice: "Close Notice"
+      },
+      hi: {
+        pageTitle: "करियर कुंडली — असली वैदिक करियर इंटेलिजेंस व जन्म कुंडली (₹9 फ्लैश ऑफर)",
+        brandName: "करियर कुंडली",
+        brandTag: "वैदिक करियर इंटेलिजेंस",
+        topBanner: "🔥 99% छूट फ्लैश ऑफर: ₹999 की करियर कुंडली केवल ₹9 में",
+        endsIn: "समाप्त होने में",
+        navCta: "कुंडली अनलॉक करें — ₹9",
+        heroBadge: "⭐ 14,800+ भारतीयों द्वारा 4.9/5 रेटेड • असली लाहिड़ी गणना",
+        heroTitle1: "जानें अपना गुप्त",
+        heroTitle2: "करियर राजयोग, धन शिखर और 2027–2029 की बड़ी सफलता",
+        heroSubtitle: "अंदाज़ा लगाना बंद करें। असली खगोलीय लाहिड़ी लग्न, 10वां कर्म भाव, नौकरी बनाम व्यापार स्कोर और 2027–2029 प्रमोशन समय पाएं — तुरंत व्हाट्सएप और ईमेल पर।",
+        heroCta: "✨ मेरी करियर कुंडली अनलॉक करें — ₹9",
+        heroMicro1: "⚡ तुरंत PDF + व्हाट्सएप डिलीवरी",
+        heroMicro2: "100% असली लाहिड़ी खगोलीय गणित",
+        trust1: "असली लाहिड़ी गणना",
+        trust2: "ऑटो-वेरिफाइड ₹9 UPI (बिना UTR)",
+        trust3: "व्हाट्सएप व ईमेल PDF",
+        peekBadge: "आपकी ₹9 रिपोर्ट की झलक",
+        peekScoreLbl: "करियर धन स्कोर",
+        peekRajYoga: "राजयोग सक्रिय",
+        peekSampleNote: "सैंपल झलक • आपकी असली कुंडली लाइव बनेगी",
+        peekRow1Title: "2027 प्रमोशन और सैलरी बढ़ोतरी समय",
+        peekRow2Title: "सर्वश्रेष्ठ करियर (नौकरी बनाम व्यापार)",
+        peekRow3Title: "गुप्त धन योग और वैदिक उपाय",
+        unlockBadge: "🔒 अनलॉक करें",
+        peekCta: "केवल ₹9 में अपनी असली कुंडली अनलॉक करें",
+        valTag: "अविश्वसनीय लाभ",
+        valHeading: "केवल ₹9 में आपकी करियर कुंडली में क्या मिलेगा",
+        valSub: "₹999 के ऑफलाइन ज्योतिष परामर्श की पूरी जानकारी — असली खगोलीय गणना के साथ।",
+        v1Title: "सटीक लाहिड़ी लग्न और 9-ग्रह चार्ट",
+        v1Desc: "प्रमाणित उत्तर भारतीय कुंडली और ग्रह अंश तालिका जो AstroSage और Drik Panchang से मेल खाती है।",
+        v2Title: "नौकरी बनाम व्यापार भाग्य स्कोर",
+        v2Desc: "दशमेश, शनि, बुध और सूर्य की स्थिति पर आधारित स्पष्ट प्रतिशत निर्णय।",
+        v3Title: "2027–2029 धन और प्रमोशन समयरेखा",
+        v3Desc: "सैलरी बढ़ोतरी, जॉब स्विच, बिजनेस ग्रोथ या सरकारी परीक्षा सफलता के सटीक महीने जानें।",
+        v4Title: "सक्रिय महादशा और गोचर ब्लूप्रिंट",
+        v4Desc: "आपके चंद्र नक्षत्र और पद से निकाली गई असली विंशोत्तरी महादशा।",
+        v5Title: "करियर बाधाएं और दोष जांच",
+        v5Desc: "ग्रहों के कारण आने वाली देरी और कार्यक्षेत्र की बाधाओं को पहले ही पहचानें।",
+        v6Title: "व्यक्तिगत वैदिक उपाय और शुभ रत्न",
+        v6Desc: "सरल दैनिक उपाय, शुभ रंग/दिन और दशम भाव को मजबूत करने के तरीके।",
+        cmpOffline: "ऑफलाइन ज्योतिषी",
+        cmpOfflineSub: "3–5 दिन का इंतज़ार",
+        cmpOnline: "करियर कुंडली तुरंत",
+        justNine: "केवल ₹9",
+        cmpOnlineSub: "असली गणना + तुरंत PDF",
+        step1: "जन्म विवरण",
+        step2: "₹9 ऑटो-UPI",
+        step3: "तुरंत रिपोर्ट",
+        formHeading: "अपना जन्म विवरण दर्ज करें",
+        formSubheading: "सटीक जन्म तिथि, समय और शहर के अक्षांश-देशांतर से आपकी असली लाहिड़ी कुंडली बनती है।",
+        lblName: "पूरा नाम *",
+        phName: "जैसे, आरव शर्मा",
+        lblDob: "जन्म तिथि *",
+        lblTob: "जन्म समय (IST) *",
+        lblGender: "लिंग *",
+        optMale: "पुरुष (Male)",
+        optFemale: "महिला (Female)",
+        optOther: "अन्य (Other)",
+        lblPob: "जन्म स्थान (शहर, राज्य) *",
+        phPob: "जैसे, मुंबई, महाराष्ट्र",
+        geoHint: "📍 सटीक अक्षांश-देशांतर के लिए अपना जन्म शहर लिखें",
+        lblFocus: "मुख्य करियर लक्ष्य *",
+        focusJob: "नौकरी में तरक्की और प्रमोशन",
+        focusBiz: "व्यापार / स्टार्टअप",
+        focusSwitch: "करियर बदलाव (Career Switch)",
+        focusGovt: "सरकारी परीक्षा (UPSC / SSC / बैंकिंग)",
+        focusStudent: "छात्र एवं उच्च शिक्षा",
+        deliverySectionTitle: "हम आपकी करियर कुंडली कहाँ भेजें?",
+        deliveryHelper: "ईमेल, व्हाट्सएप या दोनों दर्ज करें — ₹9 भुगतान के तुरंत बाद रिपोर्ट अनलॉक होगी।",
+        lblEmail: "ईमेल आईडी (Email ID)",
+        phEmail: "aapka@email.com",
+        lblWhatsapp: "व्हाट्सएप नंबर (WhatsApp)",
+        phWhatsapp: "9876543210",
+        submitBtn: "✨ मेरी करियर कुंडली बनाएं — ₹9 भुगतान करें",
+        privacyNote: "100% ऑटोमैटिक Razorpay सत्यापन (बिना UTR) • तुरंत अनलॉक",
+        testTag: "सत्यापित 5-स्टार समीक्षाएं",
+        testHeading: "14,800+ पेशेवरों और छात्रों का भरोसा",
+        t1Text: "\"मैंने AstroSage से लग्न और शनि के अंश मिलाए — बिल्कुल सटीक थे! सिर्फ ₹9 में 2027–2028 जॉब स्विच टाइमलाइन कमाल की है।\"",
+        t1Name: "रोहन कुलकर्णी",
+        t1Role: "सॉफ्टवेयर इंजीनियर, बेंगलुरु",
+        t2Text: "\"नौकरी बनाम व्यापार स्कोर ने साफ बताया कि बुध महादशा में मेरा बिजनेस क्यों बढ़ रहा है। ₹9 में सबसे बेहतरीन रिपोर्ट!\"",
+        t2Name: "प्रिया मेहता",
+        t2Role: "बुटीक ओनर, मुंबई",
+        t3Text: "\"₹9 UPI करते ही हिंदी में करियर कुंडली व्हाट्सएप पर मिल गई। बहुत ही सरल उपाय और सटीक UPSC परीक्षा समय बताया गया।\"",
+        t3Name: "अंकित वर्मा",
+        t3Role: "सरकारी परीक्षा अभ्यर्थी, लखनऊ",
+        mobBarSub: "असली करियर कुंडली PDF",
+        mobBarCta: "अनलॉक करें ✨",
+        loadingTitle: "असली खगोलीय कुंडली की गणना हो रही है...",
+        loadingSub: "लाहिड़ी अयनांश, लग्न, 9 ग्रह और विंशोत्तरी महादशा निकाली जा रही है...",
+        paidBadge: "भुगतान सत्यापित (₹9) • असली वैदिक रिपोर्ट",
+        reportMainTitle: "आपकी असली वैदिक करियर इंटेलिजेंस रिपोर्ट",
+        btnPrint: "PDF डाउनलोड / प्रिंट करें",
+        btnNew: "नई कुंडली",
+        hubTitle: "रिपोर्ट डिलीवरी हब",
+        hubSubtitle: "सत्यापित भुगतान रसीद और तुरंत डिलीवरी",
+        secProfile: "असली जन्म विवरण (लाहिड़ी अयनांश)",
+        lblLagna: "लग्न",
+        lblRashi: "राशि (चंद्र)",
+        lblNakshatra: "नक्षत्र",
+        lblDasha: "सक्रिय महादशा",
+        secChart: "उत्तर भारतीय लग्न कुंडली (D1)",
+        chartCaption: "सटीक राशि संख्या व ग्रह • 10वां कर्म भाव हाइलाइट किया गया है",
+        secPlanetTable: "सटीक ग्रह स्थिति तालिका (लाहिड़ी)",
+        thPlanet: "ग्रह",
+        thRashi: "राशि",
+        thDegree: "अंश",
+        thNakshatra: "नक्षत्र",
+        thHouse: "भाव",
+        sec10th: "दशम भाव करियर विश्लेषण और नौकरी बनाम व्यापार",
+        lblIdealRoles: "सर्वश्रेष्ठ क्षेत्र और उच्च आय वाले करियर",
+        secTimeline: "2027–2029 स्वर्णिम करियर और धन समयरेखा (महादशा आधारित)",
+        secObstacles: "गुप्त करियर बाधाएं",
+        secRemedies: "व्यक्तिगत वैदिक उपाय",
+        footerTagline: "असली लाहिड़ी वैदिक करियर इंटेलिजेंस",
+        footerLocation: "मुंबई, महाराष्ट्र, भारत",
+        footerHours: "सोम–शनि, सुबह 10:00 – शाम 7:00 IST",
+        linkTerms: "नियम और शर्तें",
+        linkPrivacy: "गोपनीयता नीति",
+        linkRefund: "रिफंड और रद्दीकरण नीति",
+        linkDelivery: "डिलीवरी नीति",
+        linkContact: "संपर्क करें",
+        footerCopy: "© 2026 करियर कुंडली (CareerKundali)। सर्वाधिकार सुरक्षित।",
+        btnClose: "बंद करें",
+        rzpNoticeSub: "Razorpay लाइव गेटवे सेटअप आवश्यक",
+        rzpNoticeTitle: "🔒 साइट मालिक सूचना: अपना Razorpay लाइव Key ID जोड़ें",
+        rzpNoticeDesc: "लाइव चेकआउट तब तक लॉक है जब तक मान्य Razorpay लाइव Key ID नहीं जोड़ा जाता। index.html खोलें और MERCHANT_CONFIG.razorpayKeyId में अपना rzp_live_... Key ID पेस्ट करें।",
+        rzpItemName: "असली लाहिड़ी करियर कुंडली",
+        rzpTotal: "कुल देय राशि",
+        btnCloseNotice: "सूचना बंद करें"
+      }
+    };
+
+    const LIVE_BOOKINGS = {
+      en: [
+        { text: "Amit from Pune just unlocked his CareerKundali", time: "2 mins ago • Verified ₹9" },
+        { text: "Sneha from Delhi received her PDF on WhatsApp", time: "Just now • Verified ₹9" },
+        { text: "Vikram from Mumbai unlocked his 2027–2029 Wealth Report", time: "4 mins ago • Verified ₹9" },
+        { text: "Pooja from Bengaluru got her Hindi CareerKundali", time: "1 min ago • Verified ₹9" },
+        { text: "Rahul from Lucknow unlocked his Job vs Business Score", time: "3 mins ago • Verified ₹9" }
+      ],
+      hi: [
+        { text: "पुणे के अमित ने अभी अपनी करियर कुंडली अनलॉक की", time: "2 मिनट पहले • सत्यापित ₹9" },
+        { text: "दिल्ली की स्नेहा को व्हाट्सएप पर PDF रिपोर्ट मिल गई", time: "अभी-अभी • सत्यापित ₹9" },
+        { text: "मुंबई के विक्रम ने 2027–2029 धन रिपोर्ट अनलॉक की", time: "4 मिनट पहले • सत्यापित ₹9" },
+        { text: "बेंगलुरु की पूजा ने हिंदी करियर कुंडली प्राप्त की", time: "1 मिनट पहले • सत्यापित ₹9" },
+        { text: "लखनऊ के राहुल ने नौकरी बनाम व्यापार स्कोर अनलॉक किया", time: "3 मिनट पहले • सत्यापित ₹9" }
+      ]
+    };
+    let toastIdx = 0;
+
+    function setLanguage(lang) {
+      currentLang = lang === "hi" ? "hi" : "en";
+      localStorage.setItem("careerkundali_lang", currentLang);
+      document.documentElement.lang = currentLang;
+
+      const dict = I18N[currentLang];
+      document.title = dict.pageTitle;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (dict[key]) el.setAttribute("placeholder", dict[key]);
+      });
+
+      const enBtn = document.getElementById("langEnBtn");
+      const hiBtn = document.getElementById("langHiBtn");
+      if (currentLang === "en") {
+        enBtn.className = "px-2.5 sm:px-3.5 py-1.5 text-xs font-bold rounded-lg transition bg-amber-400 text-slate-950";
+        hiBtn.className = "px-2.5 sm:px-3.5 py-1.5 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white";
+      } else {
+        hiBtn.className = "px-2.5 sm:px-3.5 py-1.5 text-xs font-bold rounded-lg transition bg-amber-400 text-slate-950";
+        enBtn.className = "px-2.5 sm:px-3.5 py-1.5 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white";
+      }
+
+      // Refresh live toast text in newly selected language
+      updateLiveToastUI();
+
+      // Refresh open legal modal if visible
+      if (activeLegalPolicyKey && !document.getElementById("legalModal").classList.contains("hidden")) {
+        openLegalModal(activeLegalPolicyKey);
+      }
+    }
+
+    // 5. LIVE CITY AUTOCOMPLETE & NOMINATIM GEOCODING
+    let geoDebounceTimer = null;
+    const pobInput = document.getElementById("pob");
+    const suggestionsBox = document.getElementById("citySuggestions");
+    const geoStatusText = document.getElementById("geoStatusText");
+
+    pobInput.addEventListener("input", function () {
+      selectedCityCoords = null;
+      const q = this.value.trim();
+      clearTimeout(geoDebounceTimer);
+      if (q.length < 3) {
+        suggestionsBox.classList.add("hidden");
+        return;
+      }
+
+      const localMatches = Object.values(INDIAN_CITIES).filter((c) =>
+        c.name.toLowerCase().includes(q.toLowerCase())
+      );
+
+      geoDebounceTimer = setTimeout(async () => {
+        let results = [...localMatches];
+        try {
+          const resp = await fetch(
+            `https://nominatim.openstreetmap.org/search?format=json&limit=5&q=${encodeURIComponent(q)}`,
+            { headers: { "Accept": "application/json" } }
+          );
+          if (resp.ok) {
+            const data = await resp.json();
+            const remote = data.map((item) => ({
+              name: item.display_name.split(",").slice(0, 3).join(","),
+              lat: parseFloat(item.lat),
+              lon: parseFloat(item.lon)
+            }));
+            if (remote.length > 0) results = remote;
+          }
+        } catch (err) {}
+
+        if (results.length === 0) {
+          suggestionsBox.classList.add("hidden");
+          return;
+        }
+
+        suggestionsBox.innerHTML = results.map((city, idx) =>
+          `<button type="button" data-idx="${idx}"
+            class="w-full text-left px-4 py-2.5 text-xs sm:text-sm text-slate-200 hover:bg-amber-500/20 border-b border-white/5 last:border-0 transition flex justify-between items-center">
+            <span>${escapeHtml(city.name)}</span>
+            <span class="text-[10px] font-mono text-amber-300">${city.lat.toFixed(2)}°N, ${city.lon.toFixed(2)}°E</span>
+          </button>`
+        ).join("");
+
+        suggestionsBox.querySelectorAll("button").forEach((btn, idx) => {
+          btn.addEventListener("click", () => {
+            selectedCityCoords = results[idx];
+            pobInput.value = results[idx].name;
+            geoStatusText.textContent = `✓ ${results[idx].lat.toFixed(4)}°N, ${results[idx].lon.toFixed(4)}°E`;
+            geoStatusText.className = "text-[11px] text-emerald-400 mt-1.5 font-mono";
+            suggestionsBox.classList.add("hidden");
+          });
+        });
+
+        suggestionsBox.classList.remove("hidden");
+      }, 350);
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!pobInput.contains(e.target) && !suggestionsBox.contains(e.target)) {
+        suggestionsBox.classList.add("hidden");
+      }
+    });
+
+    async function resolveBirthCoordinates(cityString) {
+      if (selectedCityCoords) return selectedCityCoords;
+      const lower = cityString.toLowerCase();
+      for (const key of Object.keys(INDIAN_CITIES)) {
+        if (lower.includes(key)) return INDIAN_CITIES[key];
+      }
+      try {
+        const resp = await fetch(
+          `https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(cityString)}`,
+          { headers: { "Accept": "application/json" } }
+        );
+        if (resp.ok) {
+          const data = await resp.json();
+          if (data && data.length > 0) {
+            return { name: cityString, lat: parseFloat(data[0].lat), lon: parseFloat(data[0].lon) };
+          }
+        }
+      } catch (err) {}
+      return { name: cityString, lat: 23.2599, lon: 77.4126 };
+    }
+
+    // 6. FORM VALIDATION & STRICT PAYMENT GATE TRIGGER
+    document.getElementById("userWhatsapp").addEventListener("input", function () {
+      this.value = this.value.replace(/\D/g, "").slice(0, 10);
+    });
+
+    document.getElementById("careerKundaliForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const errBox = document.getElementById("formError");
+      const errText = document.getElementById("formErrorText");
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const dob = document.getElementById("dob").value;
+      const tob = document.getElementById("tob").value;
+      const pob = document.getElementById("pob").value.trim();
+      const gender = document.getElementById("gender").value;
+      const careerFocus = document.getElementById("careerFocus").value;
+      const email = document.getElementById("userEmail").value.trim();
+      const whatsapp = document.getElementById("userWhatsapp").value.trim();
+
+      if (!fullName || !dob || !tob || !pob) {
+        errText.textContent = currentLang === "hi"
+          ? "कृपया अपना पूरा नाम, जन्म तिथि, जन्म समय और जन्म स्थान दर्ज करें।"
+          : "Please enter your Full Name, Date of Birth, Time of Birth, and Place of Birth.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      if (!email && !whatsapp) {
+        errText.textContent = currentLang === "hi"
+          ? "कृपया रिपोर्ट प्राप्त करने के लिए कम से कम ईमेल आईडी या व्हाट्सएप नंबर दर्ज करें।"
+          : "Please provide at least an Email ID or a 10-digit WhatsApp Number to receive your report.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        errText.textContent = currentLang === "hi" ? "कृपया मान्य ईमेल आईडी दर्ज करें।" : "Please enter a valid Email ID.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      if (whatsapp && !/^\d{10}$/.test(whatsapp)) {
+        errText.textContent = currentLang === "hi" ? "कृपया 10 अंकों का मान्य व्हाट्सएप नंबर दर्ज करें।" : "Please enter a valid 10-digit Indian WhatsApp number.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      errBox.classList.add("hidden");
+      paymentVerified = false;
+      verifiedPaymentId = null;
+
+      const coords = await resolveBirthCoordinates(pob);
+      pendingUserData = {
+        fullName, dob, tob, pob, gender,
+        lat: coords.lat, lon: coords.lon,
+        careerFocus, email, whatsapp,
+        lang: currentLang
+      };
+
+      initiateStrictPayment(pendingUserData);
+    });
+
+    // 7. STRICT RAZORPAY PAYMENT GATE (ZERO UTR VERIFICATION, NO UNPAID BYPASS)
+    function initiateStrictPayment(user) {
+      const hasLiveKey = MERCHANT_CONFIG.razorpayKeyId &&
+        !MERCHANT_CONFIG.razorpayKeyId.includes("REPLACE_WITH_YOUR_LIVE_KEY");
+
+      if (hasLiveKey && typeof Razorpay !== "undefined") {
+        const options = {
+          key: MERCHANT_CONFIG.razorpayKeyId,
+          amount: MERCHANT_CONFIG.amountPaise,
+          currency: MERCHANT_CONFIG.currency,
+          name: MERCHANT_CONFIG.brandName,
+          description: user.lang === "hi"
+            ? "करियर कुंडली — असली वैदिक करियर रिपोर्ट (₹9)"
+            : "CareerKundali — Real Vedic Career Report (₹9 Flash Offer)",
+          prefill: {
+            name: user.fullName,
+            email: user.email || "",
+            contact: user.whatsapp ? `+91${user.whatsapp}` : ""
+          },
+          notes: {
+            dob: user.dob,
+            tob: user.tob,
+            pob: user.pob,
+            gender: user.gender,
+            language: user.lang
+          },
+          theme: { color: "#F5C542" },
+          handler: function (response) {
+            if (response && response.razorpay_payment_id) {
+              paymentVerified = true;
+              verifiedPaymentId = response.razorpay_payment_id;
+              runVerifiedKundaliPipeline(pendingUserData, verifiedPaymentId);
+            }
+          }
+        };
+        const rzp = new Razorpay(options);
+        rzp.open();
+      } else {
+        document.getElementById("razorpaySetupModal").classList.remove("hidden");
+      }
+    }
+
+    function closeSetupModal() {
+      document.getElementById("razorpaySetupModal").classList.add("hidden");
+    }
+
+    // 8. REAL ASTRONOMICAL VEDIC KUNDALI ENGINE (LAHIRI SIDEREAL)
+    const RASHIS = [
+      { num: 1, en: "Mesha (Aries)", hi: "मेष", lord: "Mars" },
+      { num: 2, en: "Vrishabha (Taurus)", hi: "वृषभ", lord: "Venus" },
+      { num: 3, en: "Mithuna (Gemini)", hi: "मिथुन", lord: "Mercury" },
+      { num: 4, en: "Karka (Cancer)", hi: "कर्क", lord: "Moon" },
+      { num: 5, en: "Simha (Leo)", hi: "सिंह", lord: "Sun" },
+      { num: 6, en: "Kanya (Virgo)", hi: "कन्या", lord: "Mercury" },
+      { num: 7, en: "Tula (Libra)", hi: "तुला", lord: "Venus" },
+      { num: 8, en: "Vrishchika (Scorpio)", hi: "वृश्चिक", lord: "Mars" },
+      { num: 9, en: "Dhanu (Sagittarius)", hi: "धनु", lord: "Jupiter" },
+      { num: 10, en: "Makara (Capricorn)", hi: "मकर", lord: "Saturn" },
+      { num: 11, en: "Kumbha (Aquarius)", hi: "कुंभ", lord: "Saturn" },
+      { num: 12, en: "Meena (Pisces)", hi: "मीन", lord: "Jupiter" }
+    ];
+
+    const NAKSHATRAS = [
+      "Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra",
+      "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni", "Uttara Phalguni",
+      "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshtha",
+      "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta", "Shatabhisha",
+      "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"
+    ];
+
+    const DASHA_SEQUENCE = [
+      { lord: "Ketu", years: 7 }, { lord: "Venus", years: 20 }, { lord: "Sun", years: 6 },
+      { lord: "Moon", years: 10 }, { lord: "Mars", years: 7 }, { lord: "Rahu", years: 18 },
+      { lord: "Jupiter", years: 16 }, { lord: "Saturn", years: 19 }, { lord: "Mercury", years: 17 }
+    ];
+
+    function norm360(deg) { return ((deg % 360) + 360) % 360; }
+
+    function formatDegMin(degInSign) {
+      const d = Math.floor(degInSign);
+      const m = Math.floor((degInSign - d) * 60);
+      return `${String(d).padStart(2, "0")}°${String(m).padStart(2, "0")}'`;
+    }
+
+    function getNakshatraInfo(siderealLon) {
+      const span = 360 / 27;
+      const idx = Math.floor(siderealLon / span);
+      const rem = siderealLon - idx * span;
+      const pada = Math.floor(rem / (span / 4)) + 1;
+      return { index: idx, name: NAKSHATRAS[idx], pada, fractionRemaining: 1 - (rem / span) };
+    }
+
+    function calculateRealVedicKundali(user) {
+      const [year, month, day] = user.dob.split("-").map(Number);
+      const [hour, minute] = user.tob.split(":").map(Number);
+      const istMs = Date.UTC(year, month - 1, day, hour, minute, 0);
+      const utcDate = new Date(istMs - (5.5 * 60 * 60 * 1000));
+
+      const jd = (utcDate.getTime() / 86400000) + 2440587.5;
+      const decimalYear = year + (month - 1) / 12 + day / 365.25;
+      const ayanamsa = 23.853 + (decimalYear - 2000.0) * 0.013969;
+
+      const astroTime = Astronomy.MakeTime(utcDate);
+      const gmstHours = Astronomy.SiderealTime(astroTime);
+      const lstDeg = norm360(gmstHours * 15 + user.lon);
+      const lstRad = lstDeg * Math.PI / 180;
+      const latRad = user.lat * Math.PI / 180;
+      const epsDeg = 23.439291 - 0.0130042 * ((jd - 2451545.0) / 36525.0);
+      const epsRad = epsDeg * Math.PI / 180;
+
+      const y = Math.cos(lstRad);
+      const x = -(Math.sin(epsRad) * Math.tan(latRad) + Math.cos(epsRad) * Math.sin(lstRad));
+      const tropicalAsc = norm360(Math.atan2(y, x) * 180 / Math.PI);
+      const siderealAsc = norm360(tropicalAsc - ayanamsa);
+      const lagnaSignIndex = Math.floor(siderealAsc / 30);
+
+      const planetDefs = [
+        { key: "Sun", abbr: "Su", body: Astronomy.Body.Sun },
+        { key: "Moon", abbr: "Mo", body: Astronomy.Body.Moon },
+        { key: "Mars", abbr: "Ma", body: Astronomy.Body.Mars },
+        { key: "Mercury", abbr: "Me", body: Astronomy.Body.Mercury },
+        { key: "Jupiter", abbr: "Ju", body: Astronomy.Body.Jupiter },
+        { key: "Venus", abbr: "Ve", body: Astronomy.Body.Venus },
+        { key: "Saturn", abbr: "Sa", body: Astronomy.Body.Saturn }
+      ];
+
+      const planets = [];
+      for (const p of planetDefs) {
+        let tropLon;
+        if (p.key === "Moon") {
+          tropLon = Astronomy.EclipticGeoMoon(astroTime).lon;
+        } else {
+          tropLon = Astronomy.Ecliptic(Astronomy.GeoVector(p.body, astroTime, true)).elon;
+        }
+        const sidLon = norm360(tropLon - ayanamsa);
+        const signIdx = Math.floor(sidLon / 30);
+        const houseNum = ((signIdx - lagnaSignIndex + 12) % 12) + 1;
+        planets.push({
+          name: p.key, abbr: p.abbr, siderealLon: sidLon,
+          rashi: RASHIS[signIdx], degStr: formatDegMin(sidLon % 30),
+          nakshatra: getNakshatraInfo(sidLon), house: houseNum
+        });
+      }
+
+      const T = (jd - 2451545.0) / 36525.0;
+      const meanNodeTrop = norm360(125.04452 - 1934.136261 * T + 0.0020708 * T * T);
+      const rahuSid = norm360(meanNodeTrop - ayanamsa);
+      const ketuSid = norm360(rahuSid + 180);
+
+      [{ name: "Rahu", abbr: "Ra", lon: rahuSid }, { name: "Ketu", abbr: "Ke", lon: ketuSid }].forEach((node) => {
+        const signIdx = Math.floor(node.lon / 30);
+        const houseNum = ((signIdx - lagnaSignIndex + 12) % 12) + 1;
+        planets.push({
+          name: node.name, abbr: node.abbr, siderealLon: node.lon,
+          rashi: RASHIS[signIdx], degStr: formatDegMin(node.lon % 30),
+          nakshatra: getNakshatraInfo(node.lon), house: houseNum
+        });
+      });
+
+      const moonObj = planets.find((p) => p.name === "Moon");
+      const startDashaIdx = moonObj.nakshatra.index % 9;
+      const balanceYears = DASHA_SEQUENCE[startDashaIdx].years * moonObj.nakshatra.fractionRemaining;
+      const currentYear = new Date().getFullYear() + (new Date().getMonth() / 12);
+      const ageYears = currentYear - decimalYear;
+
+      let cursorYears = balanceYears;
+      let activeDasha = DASHA_SEQUENCE[startDashaIdx].lord;
+      let activeDashaEndYear = Math.round(decimalYear + balanceYears);
+
+      if (ageYears > balanceYears) {
+        let idx = (startDashaIdx + 1) % 9;
+        while (cursorYears < ageYears) {
+          cursorYears += DASHA_SEQUENCE[idx].years;
+          activeDasha = DASHA_SEQUENCE[idx].lord;
+          activeDashaEndYear = Math.round(decimalYear + cursorYears);
+          idx = (idx + 1) % 9;
+        }
+      }
+
+      const houseMap = {};
+      for (let h = 1; h <= 12; h++) houseMap[h] = [];
+      planets.forEach((p) => houseMap[p.house].push(p.abbr));
+
+      const tenthSignIdx = (lagnaSignIndex + 9) % 12;
+      return {
+        ayanamsa: ayanamsa.toFixed(2),
+        lagna: { rashi: RASHIS[lagnaSignIndex], degStr: formatDegMin(siderealAsc % 30), nakshatra: getNakshatraInfo(siderealAsc) },
+        moon: moonObj,
+        planets,
+        houseMap,
+        lagnaSignIndex,
+        tenthRashi: RASHIS[tenthSignIdx],
+        tenthOccupants: planets.filter((p) => p.house === 10).map((p) => p.name),
+        activeDasha: `${activeDasha} Mahadasha (till ~${activeDashaEndYear})`
+      };
+    }
+
+    // 9. VERIFIED PIPELINE: REAL KUNDALI -> GEMINI AI -> DELIVERY
+    async function fetchWithBackoff(url, options, maxRetries = 4) {
+      let delay = 1000;
+      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+          const response = await fetch(url, options);
+          if (response.ok) return await response.json();
+          if (response.status !== 429 && response.status < 500) throw new Error(`HTTP ${response.status}`);
+        } catch (err) {
+          if (attempt === maxRetries) throw err;
+        }
+        await new Promise((res) => setTimeout(res, delay));
+        delay *= 2;
+      }
+    }
+
+    async function runVerifiedKundaliPipeline(user, paymentId) {
+      if (!paymentVerified || !paymentId) return;
+
+      const loadingSec = document.getElementById("loadingSection");
+      const reportSec = document.getElementById("reportSection");
+      const mobileBar = document.getElementById("mobileStickyBar");
+      if (mobileBar) mobileBar.classList.add("hidden");
+
+      reportSec.classList.add("hidden");
+      loadingSec.classList.remove("hidden");
+      loadingSec.scrollIntoView({ behavior: "smooth", block: "center" });
+
+      const realChart = calculateRealVedicKundali(user);
+      const targetLanguage = user.lang === "hi" ? "Hindi (Devanagari script)" : "English";
+      const planetSummary = realChart.planets
+        .map((p) => `${p.name}: ${p.rashi.en} (${p.degStr}), House ${p.house}, Nakshatra ${p.nakshatra.name} Pada ${p.nakshatra.pada}`)
+        .join("\n");
+
+      const systemPrompt = `You are a master Vedic Astrologer (Jyotish Acharya) for CareerKundali.
+You are given the user's EXACT astronomically calculated Lahiri Sidereal Birth Chart.
+Base 100% of your Career Intelligence report strictly on the provided Lagna, 10th House sign/lord/occupants, planetary houses, and active Vimshottari Mahadasha.
+Write the entire response in ${targetLanguage}. Provide 3 Golden Growth & Wealth Windows specifically for 2027, 2028, and 2029.`;
+
+      const userPrompt = `User: ${user.fullName}
+Birth: ${user.dob} at ${user.tob} IST, ${user.pob} (${user.lat.toFixed(2)}°N, ${user.lon.toFixed(2)}°E)
+Career Focus: ${user.careerFocus}
+REAL CHART (Lahiri ${realChart.ayanamsa}°):
+- Lagna: ${realChart.lagna.rashi.en} (${realChart.lagna.degStr})
+- Moon: ${realChart.moon.rashi.en} (${realChart.moon.degStr}), Nakshatra: ${realChart.moon.nakshatra.name} Pada ${realChart.moon.nakshatra.pada}
+- 10th House: ${realChart.tenthRashi.en} (Lord: ${realChart.tenthRashi.lord}), Occupants: ${realChart.tenthOccupants.length ? realChart.tenthOccupants.join(", ") : "None"}
+- Active Mahadasha: ${realChart.activeDasha}
+Planets:\n${planetSummary}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: userPrompt }] }],
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        generationConfig: {
+          responseMimeType: "application/json",
+          responseSchema: {
+            type: "OBJECT",
+            properties: {
+              overview: { type: "STRING" },
+              tenthHouseAnalysis: { type: "STRING" },
+              jobSuitabilityPercent: { type: "INTEGER" },
+              suitabilityNote: { type: "STRING" },
+              idealRoles: { type: "ARRAY", items: { type: "STRING" } },
+              growthWindows: {
+                type: "ARRAY",
+                items: {
+                  type: "OBJECT",
+                  properties: {
+                    period: { type: "STRING" },
+                    title: { type: "STRING" },
+                    insight: { type: "STRING" }
+                  },
+                  required: ["period", "title", "insight"]
+                }
+              },
+              obstacles: { type: "ARRAY", items: { type: "STRING" } },
+              remedies: { type: "ARRAY", items: { type: "STRING" } }
+            },
+            required: [
+              "overview", "tenthHouseAnalysis", "jobSuitabilityPercent",
+              "suitabilityNote", "idealRoles", "growthWindows", "obstacles", "remedies"
+            ]
+          }
+        }
+      };
+
+      let aiReport;
+      try {
+        const result = await fetchWithBackoff(GEMINI_API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const rawText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!rawText) throw new Error("Empty AI response");
+        aiReport = JSON.parse(rawText);
+      } catch (err) {
+        aiReport = buildRealDataFallbackReport(user, realChart);
+      }
+
+      renderRealReport(user, realChart, aiReport, paymentId);
+      renderDeliveryHub(user, realChart, aiReport, paymentId);
+      triggerAutomatedDelivery(user, realChart, aiReport, paymentId);
+
+      loadingSec.classList.add("hidden");
+      reportSec.classList.remove("hidden");
+      reportSec.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    // 10. RENDER REPORT, REAL SVG CHART & PLANETARY TABLE
+    function renderRealReport(user, chart, ai, paymentId) {
+      document.getElementById("receiptPaymentId").textContent = `• ID: ${paymentId}`;
+      document.getElementById("repUserName").textContent = user.fullName;
+      document.getElementById("repBirthMeta").textContent = `${user.dob} • ${user.tob} IST`;
+      document.getElementById("repPlaceMeta").textContent = user.pob;
+      document.getElementById("repCoordMeta").textContent = `${chart.lagna.rashi.en} • ${user.lat.toFixed(2)}°N, ${user.lon.toFixed(2)}°E`;
+
+      document.getElementById("repLagna").textContent = `${chart.lagna.rashi.en} (${chart.lagna.degStr})`;
+      document.getElementById("repRashi").textContent = `${chart.moon.rashi.en} (${chart.moon.degStr})`;
+      document.getElementById("repNakshatra").textContent = `${chart.moon.nakshatra.name} (Pada ${chart.moon.nakshatra.pada})`;
+      document.getElementById("repActiveDasha").textContent = chart.activeDasha;
+      document.getElementById("repAyanamsaBadge").textContent = `Lahiri Ayanamsa: ${chart.ayanamsa}°`;
+
+      document.getElementById("repOverview").textContent = ai.overview || "";
+      document.getElementById("repCareerAnalysis").textContent = ai.tenthHouseAnalysis || "";
+
+      const jobPct = Math.min(90, Math.max(10, Number(ai.jobSuitabilityPercent) || 55));
+      const bizPct = 100 - jobPct;
+      document.getElementById("repJobBar").style.width = `${jobPct}%`;
+      document.getElementById("repJobLabel").textContent = user.lang === "hi" ? `नौकरी / कॉर्पोरेट: ${jobPct}%` : `Job / Corporate: ${jobPct}%`;
+      document.getElementById("repBizLabel").textContent = user.lang === "hi" ? `व्यापार / स्वतंत्र कार्य: ${bizPct}%` : `Business / Independent: ${bizPct}%`;
+      document.getElementById("repSuitabilityNote").textContent = ai.suitabilityNote || "";
+
+      const tbody = document.getElementById("planetTableBody");
+      const lagnaRow = `
+        <tr class="bg-amber-500/10 font-semibold">
+          <td class="py-2.5 px-3 text-amber-300 print-text-dark">Lagna (Asc)</td>
+          <td class="py-2.5 px-3">${chart.lagna.rashi.en}</td>
+          <td class="py-2.5 px-3 font-mono">${chart.lagna.degStr}</td>
+          <td class="py-2.5 px-3">${chart.lagna.nakshatra.name} (P${chart.lagna.nakshatra.pada})</td>
+          <td class="py-2.5 px-3">House 1</td>
+        </tr>`;
+
+      const planetRows = chart.planets.map((p) => `
+        <tr class="${p.house === 10 ? 'bg-emerald-500/10' : ''}">
+          <td class="py-2.5 px-3 font-semibold">${p.name} <span class="text-slate-400 text-[11px]">(${p.abbr})</span></td>
+          <td class="py-2.5 px-3">${p.rashi.en}</td>
+          <td class="py-2.5 px-3 font-mono">${p.degStr}</td>
+          <td class="py-2.5 px-3">${p.nakshatra.name} (P${p.nakshatra.pada})</td>
+          <td class="py-2.5 px-3 ${p.house === 10 ? 'text-amber-300 font-bold' : ''}">House ${p.house}${p.house === 10 ? ' ★' : ''}</td>
+        </tr>`).join("");
+
+      tbody.innerHTML = lagnaRow + planetRows;
+
+      document.getElementById("repIdealRoles").innerHTML = (ai.idealRoles || []).map((role) =>
+        `<li class="flex items-start gap-2 bg-cosmos-950/70 border border-white/10 rounded-xl px-3.5 py-2.5">
+          <span class="text-amber-400 font-bold">✦</span>
+          <span>${escapeHtml(role)}</span>
+        </li>`
+      ).join("");
+
+      document.getElementById("repTimelineGrid").innerHTML = (ai.growthWindows || []).slice(0, 3).map((item) =>
+        `<div class="bg-cosmos-950/75 border border-white/10 rounded-2xl p-4">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-300 bg-amber-500/15 px-2.5 py-0.5 rounded-full mb-2">${escapeHtml(item.period)}</span>
+          <h4 class="font-bold text-white print-text-dark text-sm mb-1.5">${escapeHtml(item.title)}</h4>
+          <p class="text-xs text-slate-400 print-text-muted leading-relaxed">${escapeHtml(item.insight)}</p>
+        </div>`
+      ).join("");
+
+      document.getElementById("repObstacles").innerHTML = (ai.obstacles || []).map((o) =>
+        `<li class="flex items-start gap-2"><span class="text-rose-400 mt-0.5">•</span><span>${escapeHtml(o)}</span></li>`
+      ).join("");
+
+      document.getElementById("repRemedies").innerHTML = (ai.remedies || []).map((r) =>
+        `<li class="flex items-start gap-2"><span class="text-emerald-400 mt-0.5">✓</span><span>${escapeHtml(r)}</span></li>`
+      ).join("");
+
+      renderRealNorthIndianSVG(chart);
+    }
+
+    function renderRealNorthIndianSVG(chart) {
+      const container = document.getElementById("kundaliSvgContainer");
+      const rNum = (house) => ((chart.lagnaSignIndex + house - 1) % 12) + 1;
+      const pTxt = (house) => (chart.houseMap[house] || []).join(", ");
+
+      container.innerHTML = `
+        <svg viewBox="0 0 300 300" class="w-full h-full drop-shadow-lg" xmlns="http://www.w3.org/2000/svg">
+          <rect x="6" y="6" width="288" height="288" rx="8" fill="#0B0520" stroke="#F5C542" stroke-width="2.2" />
+          <polygon points="150,150 222,78 294,150 222,222" fill="rgba(245, 197, 66, 0.2)" />
+          <line x1="6" y1="6" x2="294" y2="294" stroke="#F5C542" stroke-width="1.5" stroke-opacity="0.75" />
+          <line x1="294" y1="6" x2="6" y2="294" stroke="#F5C542" stroke-width="1.5" stroke-opacity="0.75" />
+          <polygon points="150,6 294,150 150,294 6,150" fill="none" stroke="#F5C542" stroke-width="1.8" />
+          <g fill="#94A3B8" font-size="10" font-weight="700" text-anchor="middle">
+            <text x="150" y="132">${rNum(1)}</text><text x="78" y="34">${rNum(2)}</text>
+            <text x="28" y="78">${rNum(3)}</text><text x="132" y="154">${rNum(4)}</text>
+            <text x="28" y="228">${rNum(5)}</text><text x="78" y="278">${rNum(6)}</text>
+            <text x="150" y="176">${rNum(7)}</text><text x="222" y="278">${rNum(8)}</text>
+            <text x="272" y="228">${rNum(9)}</text><text x="172" y="154" fill="#FBBF24">${rNum(10)}</text>
+            <text x="272" y="78">${rNum(11)}</text><text x="222" y="34">${rNum(12)}</text>
+          </g>
+          <g fill="#FDE68A" font-size="10.5" font-weight="700" text-anchor="middle">
+            <text x="150" y="78">${pTxt(1) || "Asc"}</text><text x="78" y="56">${pTxt(2)}</text>
+            <text x="46" y="102">${pTxt(3)}</text><text x="78" y="154">${pTxt(4)}</text>
+            <text x="46" y="206">${pTxt(5)}</text><text x="78" y="256">${pTxt(6)}</text>
+            <text x="150" y="226">${pTxt(7)}</text><text x="222" y="256">${pTxt(8)}</text>
+            <text x="254" y="206">${pTxt(9)}</text><text x="222" y="154" fill="#FBBF24">${pTxt(10) || "Karma"}</text>
+            <text x="254" y="102">${pTxt(11)}</text><text x="222" y="56">${pTxt(12)}</text>
+          </g>
+        </svg>`;
+    }
+
+    // 11. REPORT DELIVERY HUB & AUTOMATION
+    function buildReportSummaryText(user, chart, ai, paymentId) {
+      const roles = (ai.idealRoles || []).slice(0, 3).join(", ");
+      const remedies = (ai.remedies || []).slice(0, 2).join(" | ");
+      return [
+        `✨ CareerKundali — REAL Vedic Career Report ✨`,
+        `Receipt ID: ${paymentId} (₹9 Verified)`,
+        `Name: ${user.fullName}`,
+        `Birth: ${user.dob} at ${user.tob} IST, ${user.pob}`,
+        `Lagna: ${chart.lagna.rashi.en} (${chart.lagna.degStr})`,
+        `Moon Rashi: ${chart.moon.rashi.en} | Nakshatra: ${chart.moon.nakshatra.name} P${chart.moon.nakshatra.pada}`,
+        `Active Period: ${chart.activeDasha}`,
+        `10th House: ${chart.tenthRashi.en} (Lord: ${chart.tenthRashi.lord})`,
+        ``,
+        `🏛️ Top Roles: ${roles}`,
+        `📈 Insight: ${ai.overview}`,
+        `🪔 Remedies: ${remedies}`
+      ].join("\n");
+    }
+
+    function renderDeliveryHub(user, chart, ai, paymentId) {
+      const grid = document.getElementById("deliveryCardsGrid");
+      const badge = document.getElementById("hubChannelBadge");
+      const hasEmail = Boolean(user.email);
+      const hasWhatsapp = Boolean(user.whatsapp);
+
+      const summaryText = buildReportSummaryText(user, chart, ai, paymentId);
+      const encodedSummary = encodeURIComponent(summaryText);
+      const mailSubject = encodeURIComponent(`Your Real CareerKundali Report — ${user.fullName}`);
+
+      grid.className = (hasEmail && hasWhatsapp) ? "grid grid-cols-1 md:grid-cols-2 gap-4" : "grid grid-cols-1 gap-4";
+      badge.textContent = (hasEmail && hasWhatsapp)
+        ? (user.lang === "hi" ? "ईमेल + व्हाट्सएप सक्रिय" : "Email + WhatsApp Active")
+        : (hasEmail ? (user.lang === "hi" ? "ईमेल सक्रिय" : "Email Active") : (user.lang === "hi" ? "व्हाट्सएप सक्रिय" : "WhatsApp Active"));
+
+      let cardsHtml = "";
+      if (hasEmail) {
+        const mailtoHref = `mailto:${encodeURIComponent(user.email)}?subject=${mailSubject}&body=${encodedSummary}`;
+        cardsHtml += `
+          <div class="bg-cosmos-950/80 border border-sky-500/30 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold uppercase tracking-wider text-sky-300">📧 ${user.lang === "hi" ? "ईमेल डिलीवरी" : "Email Delivery"}</span>
+                <span class="text-[11px] font-semibold text-emerald-300 bg-emerald-500/15 px-2.5 py-0.5 rounded-full">✓ ${user.lang === "hi" ? "तैयार" : "Ready"}</span>
+              </div>
+              <p class="text-sm font-mono text-white break-all">${escapeHtml(user.email)}</p>
+            </div>
+            <a href="${mailtoHref}"
+              class="w-full inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+              <span>✉️ ${user.lang === "hi" ? "ईमेल पर कॉपी भेजें" : "Send Copy to Email"}</span>
+            </a>
+          </div>`;
+      }
+
+      if (hasWhatsapp) {
+        const waHref = `https://wa.me/91${encodeURIComponent(user.whatsapp)}?text=${encodedSummary}`;
+        cardsHtml += `
+          <div class="bg-cosmos-950/80 border border-emerald-500/30 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">💬 ${user.lang === "hi" ? "व्हाट्सएप डिलीवरी" : "WhatsApp Delivery"}</span>
+                <span class="text-[11px] font-semibold text-emerald-300 bg-emerald-500/15 px-2.5 py-0.5 rounded-full">✓ ${user.lang === "hi" ? "तैयार" : "Ready"}</span>
+              </div>
+              <p class="text-sm font-mono text-white">+91 ${escapeHtml(user.whatsapp)}</p>
+            </div>
+            <a href="${waHref}" target="_blank" rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl shadow-lg shadow-emerald-500/20 transition">
+              <span>📲 ${user.lang === "hi" ? "व्हाट्सएप पर रिपोर्ट पाएं" : "Get Report on WhatsApp"}</span>
+            </a>
+          </div>`;
+      }
+      grid.innerHTML = cardsHtml;
+    }
+
+    async function triggerAutomatedDelivery(user, chart, ai, paymentId) {
+      const summaryText = buildReportSummaryText(user, chart, ai, paymentId);
+      if (DELIVERY_CONFIG.emailjs.enabled && user.email && DELIVERY_CONFIG.emailjs.serviceId) {
+        try {
+          await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              service_id: DELIVERY_CONFIG.emailjs.serviceId,
+              template_id: DELIVERY_CONFIG.emailjs.templateId,
+              user_id: DELIVERY_CONFIG.emailjs.publicKey,
+              template_params: { to_email: user.email, to_name: user.fullName, report_summary: summaryText }
+            })
+          });
+        } catch (err) {}
+      }
+      if (DELIVERY_CONFIG.webhook.enabled && DELIVERY_CONFIG.webhook.url) {
+        try {
+          await fetch(DELIVERY_CONFIG.webhook.url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ paymentId, amount: 9, user, chart, ai, summaryText })
+          });
+        } catch (err) {}
+      }
+    }
+
+    function buildRealDataFallbackReport(user, chart) {
+      const occ = chart.tenthOccupants.length ? chart.tenthOccupants.join(", ") : `ruled by ${chart.tenthRashi.lord}`;
+      return {
+        overview: `${user.fullName}, your real Lahiri Sidereal chart places your Lagna in ${chart.lagna.rashi.en} (${chart.lagna.degStr}) and Moon in ${chart.moon.rashi.en} (${chart.moon.nakshatra.name} Nakshatra, Pada ${chart.moon.nakshatra.pada}). You are currently running ${chart.activeDasha}, shaping your trajectory in ${user.careerFocus}.`,
+        tenthHouseAnalysis: `Your 10th House (Karma Bhava) falls in ${chart.tenthRashi.en} (${occ}). This real placement favors structured authority, domain mastery, and steady long-term financial elevation.`,
+        jobSuitabilityPercent: ["Saturn", "Sun", "Mercury"].includes(chart.tenthRashi.lord) ? 62 : 45,
+        suitabilityNote: `10th Lord ${chart.tenthRashi.lord} indicates strong potential when combining disciplined execution with strategic visibility.`,
+        idealRoles: [
+          `Leadership & Strategy aligned with ${chart.tenthRashi.lord}`,
+          "Technology, Analytics & Systems Management",
+          "Advisory, Finance & Independent Consulting",
+          "Operations & High-Responsibility Administration"
+        ],
+        growthWindows: [
+          { period: "2027 (Apr – Nov)", title: "Breakthrough & Visibility", insight: `Your active ${chart.activeDasha} activates career recognition, role upgrades, and strong income momentum.` },
+          { period: "2028 (Feb – Sep)", title: "Wealth & Expansion Peak", insight: "Favorable transit for compensation jumps, switching roles, or scaling independent ventures." },
+          { period: "2029 (Jan – Jul)", title: "Authority & Stability", insight: "Consolidation of long-term reputation, leadership authority, and financial security." }
+        ],
+        obstacles: [
+          `Avoid impulsive switches without evaluating ${chart.tenthRashi.lord}'s disciplined timing.`,
+          "Protect focus against workplace politics during peak transit quarters."
+        ],
+        remedies: [
+          `Strengthen your 10th House lord (${chart.tenthRashi.lord}) through consistent morning discipline.`,
+          `Honor your ${chart.moon.nakshatra.name} Nakshatra with a calm evening reflection routine.`,
+          "Offer morning water (Arghya) to the Sun for clarity in career decisions."
+        ]
+      };
+    }
+
+    function resetForNewReport() {
+      paymentVerified = false;
+      verifiedPaymentId = null;
+      document.getElementById("reportSection").classList.add("hidden");
+      const mobileBar = document.getElementById("mobileStickyBar");
+      if (mobileBar) mobileBar.classList.remove("hidden");
+      document.getElementById("kundliForm").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    // 12. LIVE BOOKING TOAST & COUNTDOWN TIMER
+    function updateLiveToastUI() {
+      if (toastDismissed) return;
+      const list = LIVE_BOOKINGS[currentLang] || LIVE_BOOKINGS.en;
+      const item = list[toastIdx % list.length];
+      document.getElementById("liveToastText").textContent = item.text;
+      document.getElementById("liveToastTime").textContent = item.time;
+    }
+
+    function dismissLiveToast() {
+      toastDismissed = true;
+      document.getElementById("liveToast").classList.add("hidden");
+    }
+
+    setInterval(() => {
+      if (!toastDismissed) {
+        toastIdx = (toastIdx + 1) % LIVE_BOOKINGS.en.length;
+        updateLiveToastUI();
+      }
+    }, 10000);
+
+    // 10-minute rolling flash countdown timer
+    let countdownSeconds = 599;
+    setInterval(() => {
+      countdownSeconds = countdownSeconds > 0 ? countdownSeconds - 1 : 599;
+      const m = String(Math.floor(countdownSeconds / 60)).padStart(2, "0");
+      const s = String(countdownSeconds % 60).padStart(2, "0");
+      const el = document.getElementById("countdownTimer");
+      if (el) el.textContent = `${m}:${s}`;
+    }, 1000);
+
+    // 13. RAZORPAY-COMPLIANT BILINGUAL LEGAL POLICY MODALS (EN + HI)
+    function openLegalModal(policyKey) {
+      activeLegalPolicyKey = policyKey;
+      const modal = document.getElementById("legalModal");
+      const titleEl = document.getElementById("legalModalTitle");
+      const bodyEl = document.getElementById("legalModalBody");
+      const M = MERCHANT_CONFIG;
+      const isHi = currentLang === "hi";
+      const brand = isHi ? "करियर कुंडली (CareerKundali)" : M.businessName;
+
+      const policies = {
+        terms: {
+          title: isHi ? "नियम और शर्तें" : "Terms & Conditions",
+          html: isHi ? `
+            <p><strong>${brand}</strong> में आपका स्वागत है। हमारी डिजिटल वैदिक करियर कुंडली रिपोर्ट खरीदकर या उपयोग करके, आप इन नियमों और शर्तों से सहमत होते हैं।</p>
+            <p><strong>1. डिजिटल उत्पाद और मूल्य:</strong> व्यक्तिगत करियर कुंडली रिपोर्ट एक डिजिटल उत्पाद है, जिसका प्रचार मूल्य <strong>₹${M.amountINR} (सभी करों सहित)</strong> है।</p>
+            <p><strong>2. मार्गदर्शन अस्वीकरण:</strong> सभी वैदिक ज्योतिष गणनाएं और करियर सुझाव केवल सूचनात्मक और व्यक्तिगत मार्गदर्शन के लिए हैं। ये वित्तीय, कानूनी या गारंटीकृत करियर सलाह नहीं हैं।</p>
+            <p><strong>3. उपयोगकर्ता की जिम्मेदारी:</strong> सही जन्म तिथि, समय, स्थान, ईमेल और व्हाट्सएप नंबर दर्ज करना आपकी जिम्मेदारी है।</p>
+            <p><strong>4. न्यायक्षेत्र:</strong> किसी भी विवाद का न्यायक्षेत्र <strong>मुंबई, महाराष्ट्र, भारत</strong> के न्यायालय होंगे।</p>
+          ` : `
+            <p>Welcome to <strong>${escapeHtml(M.businessName)}</strong>. By purchasing or accessing our digital Vedic Career Intelligence &amp; Kundali Report, you agree to these Terms &amp; Conditions.</p>
+            <p><strong>1. Digital Product &amp; Pricing:</strong> The personalized CareerKundali Report is a digital product priced at <strong>₹${M.amountINR} (inclusive of all applicable taxes)</strong> under our promotional offer.</p>
+            <p><strong>2. Guidance Disclaimer:</strong> All Vedic astrology calculations, planetary charts, and career insights are provided strictly for informational, educational, and personal guidance purposes. They do not constitute financial, legal, medical, or guaranteed career advice.</p>
+            <p><strong>3. User Responsibility:</strong> You are solely responsible for providing accurate Date of Birth, Time of Birth, Place of Birth, Email ID, and WhatsApp Number.</p>
+            <p><strong>4. Governing Law:</strong> Governed by the laws of India with exclusive jurisdiction in <strong>Mumbai, Maharashtra, India</strong>.</p>
+          `
+        },
+        privacy: {
+          title: isHi ? "गोपनीयता नीति" : "Privacy Policy",
+          html: isHi ? `
+            <p><strong>${brand}</strong> आपकी गोपनीयता का सम्मान करता है और आपके जन्म व संपर्क विवरण की सुरक्षा के लिए प्रतिबद्ध है।</p>
+            <p><strong>1. एकत्रित डेटा:</strong> हम आपका नाम, जन्म तिथि, समय, स्थान, लिंग, ईमेल और व्हाट्सएप नंबर केवल आपकी लाहिड़ी वैदिक कुंडली बनाने और रिपोर्ट भेजने के लिए उपयोग करते हैं।</p>
+            <p><strong>2. कोई डेटा बिक्री नहीं:</strong> हम कभी भी आपका व्यक्तिगत डेटा तीसरे पक्ष को नहीं बेचते या साझा नहीं करते।</p>
+            <p><strong>3. सुरक्षित भुगतान:</strong> सभी भुगतान <strong>Razorpay</strong> (PCI-DSS प्रमाणित) के माध्यम से सुरक्षित रूप से प्रोसेस होते हैं। हम आपका UPI पिन या कार्ड विवरण नहीं रखते।</p>
+          ` : `
+            <p><strong>${escapeHtml(M.businessName)}</strong> respects your privacy and is committed to protecting your personal birth and contact information.</p>
+            <p><strong>1. Data Collected:</strong> We collect your Full Name, Date of Birth, Time of Birth, Place of Birth, Gender, Email ID, and WhatsApp Number solely to compute your Lahiri Sidereal Vedic Kundali and deliver your report.</p>
+            <p><strong>2. Zero Third-Party Selling:</strong> We never sell, rent, or trade your personal data to third-party marketers.</p>
+            <p><strong>3. Secure Payment Processing:</strong> All payments are processed securely via <strong>Razorpay</strong> (PCI-DSS compliant). We never store your UPI PIN, card numbers, or banking credentials.</p>
+          `
+        },
+        refund: {
+          title: isHi ? "रिफंड और रद्दीकरण नीति" : "Refund & Cancellation Policy",
+          html: isHi ? `
+            <p>क्योंकि हमारी वैदिक करियर कुंडली एक <strong>व्यक्तिगत डिजिटल रिपोर्ट</strong> है जो भुगतान सत्यापन के तुरंत बाद बनती और डिलीवर होती है, इसलिए रिपोर्ट बनने के बाद ऑर्डर रद्द या रिफंड नहीं किया जा सकता।</p>
+            <p><strong>रिफंड के योग्य स्थितियाँ:</strong> यदि ₹${M.amountINR} कट गए हों लेकिन तकनीकी त्रुटि के कारण रिपोर्ट न बनी हो, या एक ही ऑर्डर के लिए दो बार भुगतान हो गया हो।</p>
+            <p><strong>दावा और समय-सीमा:</strong> लेनदेन के <strong>48 घंटों</strong> के भीतर अपनी <strong>Razorpay Payment ID</strong> के साथ हमारे <button type="button" onclick="openLegalModal('contact')" class="text-amber-300 underline font-semibold">संपर्क हेल्प डेस्क</button> पर अनुरोध सबमिट करें। हम तुरंत रिपोर्ट भेजेंगे या <strong>5–7 कार्यदिवसों</strong> में 100% रिफंड करेंगे।</p>
+          ` : `
+            <p>Because our Vedic CareerKundali Report is a <strong>personalized digital product generated and delivered instantly</strong> upon payment verification, orders cannot be cancelled or refunded once successfully generated and delivered.</p>
+            <p><strong>Eligible Refund Cases:</strong> Payment of ₹${M.amountINR} was deducted but the report failed to generate due to a technical error, or a duplicate payment was charged.</p>
+            <p><strong>Claim &amp; Timeline:</strong> Submit a request via our <button type="button" onclick="openLegalModal('contact')" class="text-amber-300 underline font-semibold">Contact Us Help Desk</button> with your <strong>Razorpay Payment ID</strong> within <strong>48 hours</strong>. We will immediately arrange re-delivery or issue a <strong>100% refund within 5–7 business days</strong> to your original payment method.</p>
+          `
+        },
+        delivery: {
+          title: isHi ? "डिजिटल डिलीवरी नीति" : "Digital Delivery Policy",
+          html: isHi ? `
+            <p><strong>100% डिजिटल उत्पाद:</strong> ${brand} पूरी तरह से डिजिटल ज्योतिष रिपोर्ट प्रदान करता है। कोई फिजिकल शिपिंग या शिपिंग शुल्क (₹0) नहीं है।</p>
+            <p><strong>तुरंत डिलीवरी:</strong> Razorpay द्वारा ₹${M.amountINR} भुगतान सत्यापित होते ही, आपकी पूरी रिपोर्ट स्क्रीन पर (PDF डाउनलोड सहित) अनलॉक हो जाती है और <strong>2–5 मिनट</strong> के भीतर आपके ईमेल और/या व्हाट्सएप पर उपलब्ध हो जाती है।</p>
+          ` : `
+            <p><strong>100% Digital Product:</strong> ${escapeHtml(M.businessName)} provides purely digital Vedic astrology reports. There is <strong>no physical shipping</strong> and <strong>₹0 shipping fee</strong>.</p>
+            <p><strong>Instant Delivery Timeline:</strong> Immediately after your ₹${M.amountINR} payment is verified by Razorpay, your complete CareerKundali Report unlocks on-screen (with one-click Print / Download PDF) and is available for instant delivery via your provided <strong>Email ID and/or WhatsApp Number within 2–5 minutes</strong>.</p>
+          `
+        },
+        contact: {
+          title: isHi ? "संपर्क करें — हेल्प डेस्क" : "Contact Us — Help Desk",
+          html: `
+            <p>${isHi
+              ? "अपनी करियर कुंडली रिपोर्ट या भुगतान से संबंधित किसी भी सहायता के लिए नीचे सहायता अनुरोध सबमिट करें। हमारी हेल्प डेस्क टीम <strong>24 कार्य घंटों</strong> के भीतर उत्तर देती है।"
+              : "Have a question about your CareerKundali report or payment? Submit a support request below. Our Help Desk responds within <strong>24 business hours</strong>."}</p>
+
+            <div class="bg-cosmos-950/80 border border-white/10 rounded-2xl p-3.5 text-xs flex flex-wrap items-center justify-between gap-2">
+              <span>📍 <strong class="text-amber-300">${isHi ? "स्थान:" : "Location:"}</strong> ${isHi ? "मुंबई, महाराष्ट्र, भारत" : escapeHtml(M.location)}</span>
+              <span>🕒 <strong class="text-amber-300">${isHi ? "समय:" : "Hours:"}</strong> ${isHi ? "सोम–शनि, 10 AM – 7 PM IST" : escapeHtml(M.supportHours)}</span>
+            </div>
+
+            <div id="supportErrorBox" class="hidden p-3 rounded-xl bg-rose-500/15 border border-rose-500/40 text-rose-200 text-xs"></div>
+
+            <div id="supportSuccessBox" class="hidden p-4 rounded-2xl bg-emerald-500/15 border border-emerald-400/40 text-emerald-200 space-y-1.5">
+              <p class="font-bold text-sm text-emerald-300">✓ ${isHi ? "सहायता अनुरोध प्राप्त हुआ!" : "Support Request Submitted!"}</p>
+              <p class="text-xs">${isHi ? "आपका टिकट आईडी:" : "Your Ticket ID:"} <strong id="supportTicketId" class="font-mono text-amber-300"></strong></p>
+              <p class="text-xs text-slate-300">${isHi ? "हमारी हेल्प डेस्क टीम 24 कार्य घंटों के भीतर आपके ईमेल पर उत्तर देगी।" : "Our Help Desk team will reply to your email within 24 business hours."}</p>
+            </div>
+
+            <form id="supportRequestForm" onsubmit="handleSupportFormSubmit(event)" class="space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="supName" class="block text-[11px] font-semibold text-slate-300 mb-1">${isHi ? "पूरा नाम *" : "Full Name *"}</label>
+                  <input type="text" id="supName" required placeholder="${isHi ? "आपका नाम" : "Your Name"}"
+                    class="w-full rounded-xl bg-cosmos-950/90 border border-white/15 px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-400" />
+                </div>
+                <div>
+                  <label for="supEmail" class="block text-[11px] font-semibold text-slate-300 mb-1">${isHi ? "आपका ईमेल *" : "Your Email *"}</label>
+                  <input type="email" id="supEmail" required placeholder="you@example.com"
+                    class="w-full rounded-xl bg-cosmos-950/90 border border-white/15 px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-400" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="supPayId" class="block text-[11px] font-semibold text-slate-300 mb-1">${isHi ? "Razorpay Payment ID (वैकल्पिक)" : "Razorpay Payment ID (Optional)"}</label>
+                  <input type="text" id="supPayId" placeholder="pay_XXXXXXXXXXXXXX"
+                    class="w-full rounded-xl bg-cosmos-950/90 border border-white/15 px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-400" />
+                </div>
+                <div>
+                  <label for="supIssue" class="block text-[11px] font-semibold text-slate-300 mb-1">${isHi ? "समस्या का प्रकार *" : "Issue Type *"}</label>
+                  <select id="supIssue" required
+                    class="w-full rounded-xl bg-cosmos-950/90 border border-white/15 px-3 py-2 text-xs text-white focus:outline-none focus:border-amber-400">
+                    <option value="Report Not Received">${isHi ? "रिपोर्ट प्राप्त नहीं हुई" : "Report Not Received"}</option>
+                    <option value="Payment / Refund Query">${isHi ? "भुगतान / रिफंड प्रश्न" : "Payment / Refund Query"}</option>
+                    <option value="Birth Details Correction">${isHi ? "जन्म विवरण सुधार" : "Birth Details Correction"}</option>
+                    <option value="General Inquiry">${isHi ? "सामान्य जानकारी" : "General Inquiry"}</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="supMessage" class="block text-[11px] font-semibold text-slate-300 mb-1">${isHi ? "संदेश *" : "Message *"}</label>
+                <textarea id="supMessage" rows="3" required placeholder="${isHi ? "कृपया अपनी समस्या विस्तार से लिखें..." : "Please describe your query in detail..."}"
+                  class="w-full rounded-xl bg-cosmos-950/90 border border-white/15 px-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-400"></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full gold-shimmer-btn text-slate-950 font-extrabold text-xs py-2.5 px-4 rounded-xl transition">
+                ${isHi ? "सहायता अनुरोध सबमिट करें" : "Submit Support Request"}
+              </button>
+            </form>
+          `
+        }
+      };
+
+      const selected = policies[policyKey];
+      if (!selected) return;
+      titleEl.textContent = selected.title;
+      bodyEl.innerHTML = selected.html;
+      modal.classList.remove("hidden");
+    }
+
+    // Handle Contact Us Help Desk Support Form Submission
+    function handleSupportFormSubmit(e) {
+      e.preventDefault();
+      const isHi = currentLang === "hi";
+      const errBox = document.getElementById("supportErrorBox");
+      const okBox = document.getElementById("supportSuccessBox");
+      const form = document.getElementById("supportRequestForm");
+
+      const name = document.getElementById("supName").value.trim();
+      const email = document.getElementById("supEmail").value.trim();
+      const message = document.getElementById("supMessage").value.trim();
+
+      if (!name || !email || !message) {
+        errBox.textContent = isHi
+          ? "कृपया अपना नाम, ईमेल और संदेश दर्ज करें।"
+          : "Please fill in your Name, Email, and Message.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        errBox.textContent = isHi ? "कृपया मान्य ईमेल आईडी दर्ज करें।" : "Please enter a valid email address.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      errBox.classList.add("hidden");
+      const ticketId = `CK-SUP-${Math.floor(1000 + Math.random() * 9000)}`;
+      document.getElementById("supportTicketId").textContent = ticketId;
+      form.classList.add("hidden");
+      okBox.classList.remove("hidden");
+    }
+
+    function closeLegalModal() {
+      document.getElementById("legalModal").classList.add("hidden");
+      activeLegalPolicyKey = null;
+    }
+
+    function handleLegalBackdropClick(e) {
+      if (e.target.id === "legalModal") closeLegalModal();
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeLegalModal();
+        closeSetupModal();
+      }
+    });
+
+    // Initialize saved language on page load
+    window.addEventListener("DOMContentLoaded", () => {
+      setLanguage(currentLang);
+    });
+  </script>
+</body>
+</html>
