@@ -835,63 +835,14 @@
     </div>
   </div>
 
-  <!-- =========================================================
-       RAZORPAY OWNER CONFIGURATION NOTICE MODAL
-       (Shown ONLY if MERCHANT_CONFIG.razorpayKeyId is still placeholder)
-       ========================================================= -->
-  <div id="razorpaySetupModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm overflow-y-auto">
-    <div class="w-full max-w-md bg-white text-slate-900 rounded-3xl shadow-2xl overflow-hidden my-auto">
-      <div class="bg-gradient-to-r from-cosmos-900 to-indigo-950 text-white p-5 flex items-center justify-between">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center text-lg">₹9</div>
-          <div>
-            <p class="font-bold text-sm leading-tight" data-i18n="brandName">CareerKundali</p>
-            <p class="text-[11px] text-amber-300" data-i18n="rzpNoticeSub">Razorpay Live Gateway Setup Required</p>
-          </div>
-        </div>
-        <button type="button" onclick="closeSetupModal()" class="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition" aria-label="Close">✕</button>
-      </div>
-
-      <div class="p-5 space-y-4 text-sm">
-        <div class="bg-amber-50 border border-amber-300 rounded-2xl p-4 text-slate-800 space-y-2">
-          <p class="font-bold text-amber-900" data-i18n="rzpNoticeTitle">🔒 Site Owner Notice: Paste Your Razorpay Live Key ID</p>
-          <p class="text-xs leading-relaxed text-slate-700" data-i18n="rzpNoticeDesc">
-            Live checkout is locked until a valid Razorpay Live Key ID is configured. Open index.html and replace rzp_test_REPLACE_WITH_YOUR_LIVE_KEY inside MERCHANT_CONFIG.razorpayKeyId with your active rzp_live_... Key ID.
-          </p>
-        </div>
-
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs space-y-1">
-          <div class="flex justify-between text-slate-600">
-            <span data-i18n="rzpItemName">Real Sidereal CareerKundali</span>
-            <span class="line-through">₹999.00</span>
-          </div>
-          <div class="flex justify-between text-slate-900 font-extrabold text-sm pt-1 border-t border-slate-200">
-            <span data-i18n="rzpTotal">Total Payable</span>
-            <span>₹9.00</span>
-          </div>
-        </div>
-
-        <button type="button" onclick="closeSetupModal()"
-          class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl transition text-xs sm:text-sm" data-i18n="btnCloseNotice">
-          Close Notice
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- =========================================================
-       APPLICATION JAVASCRIPT
-       ========================================================= -->
   <script>
     /**
      * 1. CENTRALIZED MERCHANT & RAZORPAY CONFIGURATION
-     * Paste your Razorpay Live Key ID (rzp_live_...) below after KYC approval.
      * Privacy-safe business placeholders: no personal phone number or personal email exposed.
      */
     const MERCHANT_CONFIG = {
       businessName: "CareerKundali",
       brandName: "CareerKundali",
-      razorpayKeyId: "rzp_test_UH0Un3pGy0QRHG",
       amountPaise: 900, // ₹9
       amountINR: 9,
       originalPriceInr: 999,
@@ -923,7 +874,6 @@
 
     // Strict Payment Gate & App State
     let currentLang = localStorage.getItem("careerkundali_lang") || "en";
-    let pendingUserData = null;
     let selectedCityCoords = null;
     let paymentVerified = false;
     let verifiedPaymentId = null;
@@ -1086,12 +1036,6 @@
         linkContact: "Contact Us",
         footerCopy: "© 2026 CareerKundali. All rights reserved.",
         btnClose: "Close",
-        rzpNoticeSub: "Razorpay Live Gateway Setup Required",
-        rzpNoticeTitle: "🔒 Site Owner Notice: Paste Your Razorpay Live Key ID",
-        rzpNoticeDesc: "Live checkout is locked until a valid Razorpay Live Key ID is configured. Open index.html and replace rzp_test_REPLACE_WITH_YOUR_LIVE_KEY inside MERCHANT_CONFIG.razorpayKeyId with your active rzp_live_... Key ID.",
-        rzpItemName: "Real Sidereal CareerKundali",
-        rzpTotal: "Total Payable",
-        btnCloseNotice: "Close Notice"
       },
       hi: {
         pageTitle: "करियर कुंडली — असली वैदिक करियर इंटेलिजेंस व जन्म कुंडली (₹9 फ्लैश ऑफर)",
@@ -1218,12 +1162,6 @@
         linkContact: "संपर्क करें",
         footerCopy: "© 2026 करियर कुंडली (CareerKundali)। सर्वाधिकार सुरक्षित।",
         btnClose: "बंद करें",
-        rzpNoticeSub: "Razorpay लाइव गेटवे सेटअप आवश्यक",
-        rzpNoticeTitle: "🔒 साइट मालिक सूचना: अपना Razorpay लाइव Key ID जोड़ें",
-        rzpNoticeDesc: "लाइव चेकआउट तब तक लॉक है जब तक मान्य Razorpay लाइव Key ID नहीं जोड़ा जाता। index.html खोलें और MERCHANT_CONFIG.razorpayKeyId में अपना rzp_live_... Key ID पेस्ट करें।",
-        rzpItemName: "असली लाहिड़ी करियर कुंडली",
-        rzpTotal: "कुल देय राशि",
-        btnCloseNotice: "सूचना बंद करें"
       }
     };
 
@@ -1380,6 +1318,9 @@
 
     document.getElementById("careerKundaliForm").addEventListener("submit", async function (e) {
       e.preventDefault();
+      const submitButton = this.querySelector('button[type="submit"]');
+      if (submitButton.disabled) return;
+
       const errBox = document.getElementById("formError");
       const errText = document.getElementById("formErrorText");
 
@@ -1424,61 +1365,104 @@
       paymentVerified = false;
       verifiedPaymentId = null;
 
-      const coords = await resolveBirthCoordinates(pob);
-      pendingUserData = {
-        fullName, dob, tob, pob, gender,
-        lat: coords.lat, lon: coords.lon,
-        careerFocus, email, whatsapp,
-        lang: currentLang
-      };
-
-      initiateStrictPayment(pendingUserData);
+      submitButton.disabled = true;
+      try {
+        const coords = await resolveBirthCoordinates(pob);
+        await initiateStrictPayment({
+          fullName, dob, tob, pob, gender,
+          lat: coords.lat, lon: coords.lon,
+          careerFocus, email, whatsapp,
+          lang: currentLang
+        }, submitButton);
+      } catch {
+        errText.textContent = currentLang === "hi"
+          ? "Checkout शुरू नहीं हो सका। कृपया फिर से कोशिश करें।"
+          : "Checkout could not start. Please try again.";
+        errBox.classList.remove("hidden");
+        submitButton.disabled = false;
+      }
     });
 
-    // 7. STRICT RAZORPAY PAYMENT GATE (ZERO UTR VERIFICATION, NO UNPAID BYPASS)
-    function initiateStrictPayment(user) {
-      const hasLiveKey = MERCHANT_CONFIG.razorpayKeyId &&
-        !MERCHANT_CONFIG.razorpayKeyId.includes("e3X32oMXkDJ1ZBXGD5sUmyC1");
+    // 7. CREATE AND VERIFY THE RAZORPAY ORDER ON THE SERVER
+    async function initiateStrictPayment(user, submitButton) {
+      if (typeof Razorpay !== "function") throw new Error("Checkout unavailable");
 
-      if (hasLiveKey && typeof Razorpay !== "undefined") {
-        const options = {
-          key: MERCHANT_CONFIG.razorpayKeyId,
+      const orderResponse = await fetch("/api/create-order", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
           amount: MERCHANT_CONFIG.amountPaise,
-          currency: MERCHANT_CONFIG.currency,
-          name: MERCHANT_CONFIG.brandName,
-          description: user.lang === "hi"
-            ? "करियर कुंडली — असली वैदिक करियर रिपोर्ट (₹9)"
-            : "CareerKundali — Real Vedic Career Report (₹9 Flash Offer)",
-          prefill: {
-            name: user.fullName,
-            email: user.email || "",
-            contact: user.whatsapp ? `+91${user.whatsapp}` : ""
-          },
-          notes: {
-            dob: user.dob,
-            tob: user.tob,
-            pob: user.pob,
-            gender: user.gender,
-            language: user.lang
-          },
-          theme: { color: "#F5C542" },
-          handler: function (response) {
-            if (response && response.razorpay_payment_id) {
-              paymentVerified = true;
-              verifiedPaymentId = response.razorpay_payment_id;
-              runVerifiedKundaliPipeline(pendingUserData, verifiedPaymentId);
-            }
-          }
-        };
-        const rzp = new Razorpay(options);
-        rzp.open();
-      } else {
-        document.getElementById("razorpaySetupModal").classList.remove("hidden");
-      }
-    }
+          currency: MERCHANT_CONFIG.currency
+        })
+      });
+      if (!orderResponse.ok) throw new Error("Order creation failed");
 
-    function closeSetupModal() {
-      document.getElementById("razorpaySetupModal").classList.add("hidden");
+      const order = await orderResponse.json();
+      if (!order.order_id || !order.key_id || order.amount !== MERCHANT_CONFIG.amountPaise ||
+          order.currency !== MERCHANT_CONFIG.currency) {
+        throw new Error("Invalid checkout order");
+      }
+
+      const checkout = new Razorpay({
+        key: order.key_id,
+        order_id: order.order_id,
+        amount: order.amount,
+        currency: order.currency,
+        name: MERCHANT_CONFIG.brandName,
+        description: user.lang === "hi"
+          ? "करियर कुंडली — असली वैदिक करियर रिपोर्ट (₹9)"
+          : "CareerKundali — Real Vedic Career Report (₹9 Flash Offer)",
+        prefill: {
+          name: user.fullName,
+          email: user.email || "",
+          contact: user.whatsapp ? `+91${user.whatsapp}` : ""
+        },
+        notes: {
+          dob: user.dob,
+          tob: user.tob,
+          pob: user.pob,
+          gender: user.gender,
+          language: user.lang
+        },
+        theme: { color: "#F5C542" },
+        modal: {
+          ondismiss: function () {
+            submitButton.disabled = false;
+          }
+        },
+        handler: async function (response) {
+          try {
+            const verificationResponse = await fetch("/api/verify-payment", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                razorpay_order_id: order.order_id,
+                razorpay_payment_id: response.razorpay_payment_id,
+                razorpay_signature: response.razorpay_signature
+              })
+            });
+            if (!verificationResponse.ok || (await verificationResponse.json()).verified !== true) {
+              throw new Error("Payment verification failed");
+            }
+          } catch {
+            document.getElementById("formErrorText").textContent = currentLang === "hi"
+              ? "भुगतान की पुष्टि नहीं हो सकी। अगर पैसे कट गए हैं, तो सहायता से संपर्क करें।"
+              : "Payment could not be verified. If you were charged, contact support.";
+            document.getElementById("formError").classList.remove("hidden");
+            submitButton.disabled = false;
+            return;
+          }
+
+          paymentVerified = true;
+          verifiedPaymentId = response.razorpay_payment_id;
+          try {
+            await runVerifiedKundaliPipeline(user, verifiedPaymentId);
+          } finally {
+            submitButton.disabled = false;
+          }
+        }
+      });
+      checkout.open();
     }
 
     // 8. REAL ASTRONOMICAL VEDIC KUNDALI ENGINE (LAHIRI SIDEREAL)
@@ -2201,7 +2185,6 @@ Planets:\n${planetSummary}`;
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         closeLegalModal();
-        closeSetupModal();
       }
     });
 
