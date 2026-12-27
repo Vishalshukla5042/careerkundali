@@ -891,7 +891,7 @@
     const MERCHANT_CONFIG = {
       businessName: "CareerKundali",
       brandName: "CareerKundali",
-      razorpayKeyId: "rzp_test_UH1lyJPjk7blok",
+      razorpayKeyId: "",
       amountPaise: 900, // ₹9
       amountINR: 9,
       originalPriceInr: 999,
@@ -1436,15 +1436,33 @@
     });
 
     // 7. STRICT RAZORPAY PAYMENT GATE (ZERO UTR VERIFICATION, NO UNPAID BYPASS)
-    function initiateStrictPayment(user) {
-      const hasLiveKey = MERCHANT_CONFIG.razorpayKeyId &&
-        !MERCHANT_CONFIG.razorpayKeyId.includes("e3X32oMXkDJ1ZBXGD5sUmyC1");
+    async function initiateStrictPayment(user) {
+      if (typeof Razorpay === "undefined") {
+        document.getElementById("razorpaySetupModal").classList.remove("hidden");
+        return;
+      }
 
-      if (hasLiveKey && typeof Razorpay !== "undefined") {
+      try {
+        const response = await fetch("/api/create-order", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            amount: MERCHANT_CONFIG.amountPaise,
+            currency: MERCHANT_CONFIG.currency,
+            receipt: `ck_${Date.now()}`
+          })
+        });
+
+        const orderData = await response.json();
+        if (!response.ok || !orderData.order_id || !orderData.key_id) {
+          throw new Error(orderData.error || "Unable to create payment order.");
+        }
+
         const options = {
-          key: MERCHANT_CONFIG.razorpayKeyId,
-          amount: MERCHANT_CONFIG.amountPaise,
-          currency: MERCHANT_CONFIG.currency,
+          key: orderData.key_id,
+          order_id: orderData.order_id,
+          amount: orderData.amount || MERCHANT_CONFIG.amountPaise,
+          currency: orderData.currency || MERCHANT_CONFIG.currency,
           name: MERCHANT_CONFIG.brandName,
           description: user.lang === "hi"
             ? "करियर कुंडली — असली वैदिक करियर रिपोर्ट (₹9)"
@@ -1462,17 +1480,18 @@
             language: user.lang
           },
           theme: { color: "#F5C542" },
-          handler: function (response) {
-            if (response && response.razorpay_payment_id) {
+          handler: function (paymentResponse) {
+            if (paymentResponse && paymentResponse.razorpay_payment_id) {
               paymentVerified = true;
-              verifiedPaymentId = response.razorpay_payment_id;
+              verifiedPaymentId = paymentResponse.razorpay_payment_id;
               runVerifiedKundaliPipeline(pendingUserData, verifiedPaymentId);
             }
           }
         };
+
         const rzp = new Razorpay(options);
         rzp.open();
-      } else {
+      } catch (error) {
         document.getElementById("razorpaySetupModal").classList.remove("hidden");
       }
     }
