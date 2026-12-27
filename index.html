@@ -891,7 +891,7 @@
     const MERCHANT_CONFIG = {
       businessName: "CareerKundali",
       brandName: "CareerKundali",
-      razorpayKeyId: "rzp_test_REPLACE_WITH_YOUR_LIVE_KEY",
+      razorpayKeyId: "rzp_test_UH0Un3pGy0QRHG",
       amountPaise: 900, // ₹9
       amountINR: 9,
       originalPriceInr: 999,
@@ -1438,7 +1438,7 @@
     // 7. STRICT RAZORPAY PAYMENT GATE (ZERO UTR VERIFICATION, NO UNPAID BYPASS)
     function initiateStrictPayment(user) {
       const hasLiveKey = MERCHANT_CONFIG.razorpayKeyId &&
-        !MERCHANT_CONFIG.razorpayKeyId.includes("REPLACE_WITH_YOUR_LIVE_KEY");
+        !MERCHANT_CONFIG.razorpayKeyId.includes("e3X32oMXkDJ1ZBXGD5sUmyC1");
 
       if (hasLiveKey && typeof Razorpay !== "undefined") {
         const options = {
